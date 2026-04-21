@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="aboutus.css">
+    <title>TechEdify</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <video src="logo.mp4" autoplay loop width="70px" height="50px" muted></video>
+            <div class="text">TechEdify</div>
+        </div>
+        <div class="search">
+            <div class="icon">
+                🔍︎
+            </div>
+            <input type="text" placeholder="Search...">
+            <button>Search</button>
+        </div>
+        <div class="signup">
+            <button onclick="window.location.href='signup.html'">Sign Up</button>
+        </div>
+    </nav>
+
+    <div class="nav">
+        <a href="index.html" class="text_1" id="home">Home</a>
+        <a href="courses.html" class="text_1">Courses</a>
+        <a href="blog.html" class="text_1">Blog</a>
+        <a href="aboutus.html" class="text_1">About Us</a>
+        <a href="contact_us.html" class="text_1" id="contact">Contact Us</a>
+    </div>
+
+    <!-- HERO SECTION -->
+<div class="about-hero">
+    <h1>About TechEdify 🚀</h1>
+    <p>Empowering learners to build skills for the future</p>
+</div>
+
+<!-- ABOUT CONTENT -->
+<div class="about-content">
+
+    <div class="box">
+        <h2>Who We Are</h2>
+        <p>
+            TechEdify is a modern learning platform focused on helping students
+            master web development with simple and practical teaching methods.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Our Mission</h2>
+        <p>
+            Our mission is to make tech education easy, accessible, and powerful
+            for everyone who wants to learn and grow.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Why Choose Us?</h2>
+        <ul>
+            <li>✔ Beginner Friendly</li>
+            <li>✔ Practical Learning</li>
+            <li>✔ Clean UI Experience</li>
+            <li>✔ Real Projects</li>
+        </ul>
+    </div>
+
+</div>
+
+<!-- TEAM SECTION -->
+<div class="team">
+    <h2>Our Team</h2>
+
+    <div class="team-container">
+
+        <div class="member">
+            <h3>Mohit Yadav</h3>
+            <p>Frontend Developer</p>
+        </div>
+
+        <div class="member">
+            <h3>Sanyam Mehra</h3>
+            <p>Backend Developer</p>
+        </div>
+
+    </div>
+</div>
+<script>
+    
+// =========================
+// 🔥 PRO CHATBOT
+// =========================
+
+// ===== FLOAT BUTTON =====
+const chatBtn = document.createElement("button");
+chatBtn.innerText = "💬";
+
+Object.assign(chatBtn.style, {
+    position: "fixed",
+    bottom: "20px",
+    right: "20px",
+    width: "60px",
+    height: "60px",
+    borderRadius: "50%",
+    border: "none",
+    background: "linear-gradient(135deg,#00A8FF,#18FF5B)",
+    color: "#fff",
+    fontSize: "22px",
+    cursor: "pointer",
+    zIndex: "10000",
+    boxShadow: "0 10px 25px rgba(0,0,0,0.4)"
+});
+
+document.body.appendChild(chatBtn);
+
+
+// ===== OVERLAY =====
+const overlay = document.createElement("div");
+
+Object.assign(overlay.style, {
+    position: "fixed",
+    top: "0",
+    left: "0",
+    width: "100%",
+    height: "100%",
+    background: "rgba(0,0,0,0.6)",
+    backdropFilter: "blur(8px)",
+    display: "none",
+    justifyContent: "center",
+    alignItems: "center",
+    zIndex: "9999"
+});
+
+document.body.appendChild(overlay);
+
+
+// ===== CHATBOX =====
+const chatBox = document.createElement("div");
+
+Object.assign(chatBox.style, {
+    width: "360px",
+    height: "500px",
+    background: "rgba(255,255,255,0.08)",
+    backdropFilter: "blur(20px)",
+    borderRadius: "20px",
+    display: "flex",
+    flexDirection: "column",
+    overflow: "hidden",
+    boxShadow: "0 20px 50px rgba(0,0,0,0.6)",
+    transform: "scale(0.8)",
+    opacity: "0",
+    transition: "all 0.3s ease"
+});
+
+
+// ===== HEADER =====
+const header = document.createElement("div");
+
+header.innerHTML = `
+    <span>TechEdify AI 🤖</span>
+    <span id="closeChat" style="cursor:pointer;font-size:18px;">✖</span>
+`;
+
+Object.assign(header.style, {
+    padding: "12px",
+    background: "linear-gradient(90deg,#00A8FF,#18FF5B)",
+    color: "#fff",
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    fontWeight: "bold"
+});
+
+
+// ===== MESSAGES =====
+const messages = document.createElement("div");
+
+Object.assign(messages.style, {
+    flex: "1",
+    padding: "10px",
+    overflowY: "auto",
+    display: "flex",
+    flexDirection: "column",
+    gap: "8px"
+});
+
+
+// ===== INPUT AREA =====
+const inputArea = document.createElement("div");
+inputArea.style.display = "flex";
+
+const input = document.createElement("input");
+input.placeholder = "Ask about HTML, CSS, JS...";
+Object.assign(input.style, {
+    flex: "1",
+    padding: "10px",
+    border: "none",
+    outline: "none",
+    background: "transparent",
+    color: "white"
+});
+
+const sendBtn = document.createElement("button");
+sendBtn.innerText = "➤";
+
+Object.assign(sendBtn.style, {
+    padding: "10px",
+    border: "none",
+    background: "#00A8FF",
+    color: "#fff",
+    cursor: "pointer"
+});
+
+inputArea.appendChild(input);
+inputArea.appendChild(sendBtn);
+
+
+// ===== APPEND =====
+chatBox.appendChild(header);
+chatBox.appendChild(messages);
+chatBox.appendChild(inputArea);
+overlay.appendChild(chatBox);
+
+
+// ===== OPEN CHAT =====
+chatBtn.onclick = () => {
+    overlay.style.display = "flex";
+
+    setTimeout(() => {
+        chatBox.style.transform = "scale(1)";
+        chatBox.style.opacity = "1";
+    }, 50);
+};
+
+
+// ===== CLOSE CHAT =====
+header.querySelector("#closeChat").onclick = () => {
+    chatBox.style.transform = "scale(0.8)";
+    chatBox.style.opacity = "0";
+
+    setTimeout(() => {
+        overlay.style.display = "none";
+    }, 300);
+};
+
+
+// ===== MESSAGE BUBBLE =====
+function createBubble(text, type) {
+    const msg = document.createElement("div");
+
+    msg.innerText = text;
+
+    Object.assign(msg.style, {
+        padding: "8px 12px",
+        borderRadius: "12px",
+        maxWidth: "75%",
+        fontSize: "13px",
+        color: "#fff",
+        alignSelf: type === "user" ? "flex-end" : "flex-start",
+        background: type === "user"
+            ? "linear-gradient(90deg,#00A8FF,#18FF5B)"
+            : "rgba(255,255,255,0.1)"
+    });
+
+    messages.appendChild(msg);
+    messages.scrollTop = messages.scrollHeight;
+}
+
+
+// ===== BOT THINKING =====
+function botTyping(callback) {
+    const typing = createBubble("Typing...", "bot");
+
+    setTimeout(() => {
+        messages.removeChild(messages.lastChild);
+        callback();
+    }, 1000);
+}
+
+
+// ===== SMART REPLIES =====
+function getReply(msg) {
+    msg = msg.toLowerCase();
+
+    if (msg.includes("html")) return "HTML structures web pages 🧱";
+    if (msg.includes("css")) return "CSS styles your website 🎨";
+    if (msg.includes("js")) return "JavaScript adds interactivity ⚡";
+    if (msg.includes("hello")) return "Hey 👋 how can I help?";
+    
+    return "Try asking about HTML, CSS or JS 😎";
+}
+
+
+// ===== SEND MESSAGE =====
+function sendMessage() {
+    if (input.value.trim() === "") return;
+
+    const userText = input.value;
+    createBubble(userText, "user");
+
+    input.value = "";
+
+    botTyping(() => {
+        const reply = getReply(userText);
+        createBubble(reply, "bot");
+    });
+}
+
+sendBtn.onclick = sendMessage;
+
+input.addEventListener("keypress", (e) => {
+    if (e.key === "Enter") sendMessage();
+});
+// =========================
+// 🔍 SEARCH FUNCTIONALITY
+// =========================
+
+const searchInput = document.querySelector(".search input");
+const searchBtn = document.querySelector(".search button");
+
+// create suggestion box
+const suggestionBox = document.createElement("div");
+
+suggestionBox.style.position = "absolute";
+suggestionBox.style.top = "45px";
+suggestionBox.style.left = "0";
+suggestionBox.style.width = "100%";
+suggestionBox.style.background = "#020617";
+suggestionBox.style.border = "1px solid rgba(255,255,255,0.2)";
+suggestionBox.style.borderRadius = "5px";
+suggestionBox.style.display = "none";
+suggestionBox.style.flexDirection = "column";
+suggestionBox.style.zIndex = "999";
+
+document.querySelector(".search").style.position = "relative";
+document.querySelector(".search").appendChild(suggestionBox);
+
+// pages map
+const pages = {
+    html: "html.html",
+    css: "css.html",
+    javascript: "js.html",
+    js: "js.html"
+};
+
+// =========================
+// SHOW SUGGESTIONS
+// =========================
+searchInput.addEventListener("input", () => {
+
+    const value = searchInput.value.toLowerCase().trim();
+    suggestionBox.innerHTML = "";
+
+    if (value === "") {
+        suggestionBox.style.display = "none";
+        return;
+    }
+
+    let found = false;
+
+    Object.keys(pages).forEach(key => {
+        if (key.includes(value)) {
+            found = true;
+
+            const item = document.createElement("div");
+            item.innerText = key.toUpperCase();
+
+            item.style.padding = "10px";
+            item.style.cursor = "pointer";
+            item.style.color = "white";
+
+            item.addEventListener("mouseenter", () => {
+                item.style.background = "#00A8FF";
+            });
+
+            item.addEventListener("mouseleave", () => {
+                item.style.background = "transparent";
+            });
+
+            // click suggestion
+            item.addEventListener("click", () => {
+                window.location.href = pages[key];
+            });
+
+            suggestionBox.appendChild(item);
+        }
+    });
+
+    suggestionBox.style.display = found ? "flex" : "none";
+});
+
+
+// =========================
+// SEARCH BUTTON CLICK
+// =========================
+searchBtn.addEventListener("click", () => {
+
+    const value = searchInput.value.toLowerCase().trim();
+
+    if (pages[value]) {
+        window.location.href = pages[value];
+    } else {
+        alert("Invalid Input ❌");
+    }
+});
+
+
+// =========================
+// ENTER KEY SUPPORT
+// =========================
+searchInput.addEventListener("keypress", (e) => {
+    if (e.key === "Enter") {
+        searchBtn.click();
+    }
+});
+
+
+// =========================
+// CLOSE SUGGESTIONS ON OUTSIDE CLICK
+// =========================
+document.addEventListener("click", (e) => {
+    if (!document.querySelector(".search").contains(e.target)) {
+        suggestionBox.style.display = "none";
+    }
+});
+</script>
+</body>
+</html>

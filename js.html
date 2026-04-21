@@ -1,0 +1,6159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="js.css">
+    <title>TechEdify</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <video src="logo.mp4" autoplay loop width="70px" height="50px" muted></video>
+            <div class="text">TechEdify</div>
+        </div>
+        <div class="search">
+            <div class="icon">
+                🔍︎
+            </div>
+            <input type="text" placeholder="Search...">
+            <button>Search</button>
+        </div>
+        <div class="signup">
+            <button onclick="window.location.href='signup.html'">Sign Up</button>
+        </div>
+    </nav>
+
+    <div class="nav">
+        <a href="index.html" class="text_1" id="home">Home</a>
+        <a href="courses.html" class="text_1">Courses</a>
+        <a href="blog.html" class="text_1">Blog</a>
+        <a href="aboutus.html" class="text_1">About Us</a>
+        <a href="contact_us.html" class="text_1" id="contact">Contact Us</a>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+<div class="learn-container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <p class="main" onclick="toggleMenu('basicsMenu')">JavaScript Basics ⌄</p>
+        <div id="basicsMenu" class="subMenu">
+            <p onclick="showContent('introduction')">Introduction</p>
+            <p onclick="showContent('variables')">Variables</p>
+            <p onclick="showContent('operators')">Operators</p>
+            <p onclick="showContent('control-statements')">Control Statements</p>
+        </div>
+
+        <p class="main" onclick="toggleMenu('arrMenu')">Arrays & Strings ⌄</p>
+        <div id="arrMenu" class="subMenu">
+            <p onclick="showContent('arrays')">Arrays</p>
+            <p onclick="showContent('array-methods')">Array Methods</p>
+            <p onclick="showContent('strings')">Strings</p>
+            <p onclick="showContent('string-methods')">String Methods</p>
+        </div>
+
+        <p class="main" onclick="toggleMenu('funcMenu')">Functions & Objects ⌄</p>
+        <div id="funcMenu" class="subMenu">
+            <p onclick="showContent('functions')">Functions</p>
+            <p onclick="showContent('function-expressions')">Function Expressions</p>
+             <p onclick="showContent('function-overloading')">Function Overloading</p>
+            <p onclick="showContent('objects')">Objects</p>
+             <p onclick="showContent('constructors')">Constructors</p>
+        </div>
+
+        <p class="main" onclick="toggleMenu('asyncMenu')">Asynchronous Programming ⌄</p>
+        <div id="asyncMenu" class="subMenu">
+            <p onclick="showContent('asynchronous')">Asynchronous</p>
+            <p onclick="showContent('callbacks')">Callbacks</p>
+            <p onclick="showContent('promises')">Promises</p>
+            <p onclick="showContent('event-loop')">Event Loop</p>
+            <p onclick="showContent('async-await')">Async Await Functions</p>
+        </div>
+
+        <p class="main" onclick="toggleMenu('exceptMenu')">Exception Handling ⌄</p>
+        <div id="exceptMenu" class="subMenu">
+            <p onclick="showContent('error-and-exception-handling')">Error and  Exception Handling</p>
+            <p onclick="showContent('error-throw-try-catch')">Errors Throw & Try to Catch</p>
+             <p onclick="showContent('custom-errors')">Custom Errors</p>
+        </div>
+
+        <p class="main" onclick="toggleMenu('oopMenu')">OOP ⌄</p>
+        <div id="oopMenu" class="subMenu">
+            <p onclick="showContent('classes-and-objects')">Classes & Objects</p>
+            <p onclick="showContent('oop')">OOP</p>
+            <p onclick="showContent('access-modifiers')">Access Modifiers</p>
+            <p onclick="showContent('constructors')">Constructors</p>
+        </div>
+
+        <p class="main" onclick="toggleMenu('domMenu')">DOM ⌄</p>
+        <div id="domMenu" class="subMenu">
+            <p onclick="showContent('dom')">DOM</p>
+            <p onclick="showContent('dom-elements')">DOM Elements</p>
+            <p onclick="showContent('custom-events')">Custom Events</p>
+            <p onclick="showContent('add-event-listener')">ADD event listener</p>
+        </div>
+        </div>
+
+        
+        </div>
+
+        
+
+        
+        </div>
+
+
+        </div>
+
+    </div>
+
+    <!-- CONTENT (FIXED POSITION) -->
+    <div class="content">
+
+        <!-- INTRO -->
+        <div id="introduction" class="tab active">
+<h1 style="text-align: center;">Introduction to JavaScript</h1>
+
+    <p><b>Last Updated :</b> 10 Apr, 2026</p>
+
+    <p>
+        JavaScript is a versatile, dynamically typed programming language that brings life to web pages by making them interactive.
+        It is used for building interactive web applications, supports both client-side and server-side development,
+        and integrates seamlessly with HTML, CSS, and a rich standard library.
+    </p>
+
+    <p>ygfds</p>
+
+    <ul>
+        <li>JavaScript is a single-threaded language that executes one task at a time.</li>
+        <li>It is an interpreted language which means it executes the code line by line.</li>
+        <li>The data type of the variable is decided at run-time in JavaScript, which is why it is called dynamically typed.</li>
+    </ul>
+
+    <h2>"Hello, World!" Program in Browser Console</h2>
+
+    <p>
+        A "Hello, World!" program is the simplest way to get started with any programming language.
+        Here’s how you can write one using JavaScript.
+    </p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">hello-browser.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;html&gt;
+&lt;head&gt;&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Check the console for the message!&lt;/h1&gt;
+    &lt;script&gt;
+        // This is our first JavaScript program
+        console.log("Hello, World!");
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+    </div>
+
+    <p>
+        The &lt;script&gt; tag is used to include JavaScript code inside an HTML document.
+        console.log() prints messages to the browser's developer console.
+    </p>
+
+    <h2>"Hello World" Program in Server Console</h2>
+
+    <p>
+        We can also print the "Hello World" program directly into the console terminal without embedding it into HTML.
+        Create an index.js file and add the code to it.
+    </p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">index.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+// This is a comment
+console.log("Hello, World!");
+</pre>
+    </div>
+
+    <p><b>Run it in your terminal with:</b></p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">terminal</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+node index.js
+</pre>
+    </div>
+
+    <h2>Comments in JavaScript</h2>
+
+    <p>
+        Comments are notes in your code that the JavaScript interpreter ignores.
+        They’re great for explaining what your code does or for testing purposes.
+    </p>
+
+    <p><b>Single-line comment:</b></p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">single-comment.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+// This is a single-line comment
+</pre>
+    </div>
+
+    <p><b>Multi-line comment:</b></p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">multi-comment.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+/* This is a multi-line comment
+   spanning multiple lines */
+</pre>
+    </div>
+
+    <h2>Features of JavaScript</h2>
+
+    <ul>
+        <li><b>Client-Side Scripting:</b> Runs in the browser for faster response.</li>
+        <li><b>Versatile:</b> Used for simple to complex applications.</li>
+        <li><b>Event-Driven:</b> Responds to user actions like clicks.</li>
+        <li><b>Asynchronous:</b> Handles background tasks without freezing UI.</li>
+        <li><b>Rich Ecosystem:</b> Includes libraries like React, Angular, and Vue.js.</li>
+    </ul>
+
+    <h2>Client Side and Server Side Nature of JavaScript</h2>
+
+    <h3>Client-Side:</h3>
+    <ul>
+        <li>Controls browser and DOM.</li>
+        <li>Handles user events like clicks and inputs.</li>
+        <li>Libraries: AngularJS, ReactJS, VueJS.</li>
+    </ul>
+
+    <h3>Server-Side:</h3>
+    <ul>
+        <li>Works with databases and files.</li>
+        <li>Used with Node.js and Express.js.</li>
+    </ul>
+
+    <h2>Programming Paradigms in JavaScript</h2>
+
+    <p><b>Imperative Programming:</b> Focuses on how tasks are performed.</p>
+    <p><b>Declarative Programming:</b> Focuses on what should be done.</p>
+
+    <h2>Limitations of JavaScript</h2>
+
+    <ul>
+        <li><b>Security Risks:</b> Vulnerable to XSS attacks.</li>
+        <li><b>Performance:</b> Slower for heavy tasks.</li>
+        <li><b>Complexity:</b> Advanced concepts require deeper knowledge.</li>
+        <li><b>Weak Type Checking:</b> Can cause runtime issues.</li>
+    </ul>
+
+    <h2>JavaScript Versions</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Version</th>
+            <th>Year</th>
+            <th>Key Features</th>
+        </tr>
+        <tr>
+            <td>ES5</td>
+            <td>2009</td>
+            <td>strict mode, JSON, getters/setters</td>
+        </tr>
+        <tr>
+            <td>ES6</td>
+            <td>2015</td>
+            <td>let/const, classes, arrow functions</td>
+        </tr>
+        <tr>
+            <td>ES7-ES13</td>
+            <td>2016-2022</td>
+            <td>async/await, BigInt, optional chaining</td>
+        </tr>
+        <tr>
+            <td>ES14</td>
+            <td>2023</td>
+            <td>toSorted, findLast, static blocks</td>
+        </tr>
+    </table>
+
+    <p><b>Note:</b> Older browsers may not support ES6.</p>
+
+        </div>
+        <!-- VARIABLES -->
+        <div id="variables" class="tab">
+            <h1 style="text-align: center;">Variables and Datatypes in JavaScript</h1>
+
+    <p><b>Last Updated :</b> 10 Apr, 2026</p>
+
+    <p>
+        Variables and Data Types in JavaScript are fundamental concepts used to store and manage data in a program.
+        They define how information is declared, stored, and manipulated during execution.
+    </p>
+
+    <ul>
+        <li><b>Variables:</b> Declared using var, let, and const to store data values.</li>
+        <li><b>Primitive Data Types:</b> Number, String, Boolean, Null, Undefined, BigInt, Symbol.</li>
+        <li><b>Non-Primitive Data Types:</b> Object, Array, Function.</li>
+    </ul>
+
+    <h2>Variables</h2>
+
+    <p>
+        A variable is like a container that holds data that can be reused or updated later in the program.
+        In JavaScript, variables are declared using var, let, or const.
+    </p>
+
+    <h3>1. var Keyword</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">var-example.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+var n = 5;
+console.log(n);
+
+var n = 20; // reassigning is allowed
+console.log(n);
+</pre>
+    </div>
+
+    <h3>2. let Keyword</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">let-example.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let n = 10;
+n = 20; // Value can be updated
+// let n = 15; // cannot redeclare
+console.log(n);
+</pre>
+    </div>
+
+    <h3>3. const Keyword</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">const-example.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const n = 100;
+// n = 200; This will throw an error
+console.log(n);
+</pre>
+    </div>
+
+    <h2>Data Types</h2>
+
+    <p>
+        JavaScript supports various datatypes, broadly categorized into primitive and non-primitive types.
+    </p>
+
+    <h3>Primitive Datatypes</h3>
+
+    <p><b>1. Number</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">number.js</span>
+        </div>
+<pre>
+let n = 42;
+let pi = 3.14;
+</pre>
+    </div>
+
+    <p><b>2. String</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">string.js</span>
+        </div>
+<pre>
+let s = "Hello, World!";
+</pre>
+    </div>
+
+    <p><b>3. Boolean</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">boolean.js</span>
+        </div>
+<pre>
+let bool = true;
+</pre>
+    </div>
+
+    <p><b>4. Undefined</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">undefined.js</span>
+        </div>
+<pre>
+let notAssigned;
+console.log(notAssigned);
+</pre>
+    </div>
+
+    <p><b>5. Null</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">null.js</span>
+        </div>
+<pre>
+let empty = null;
+</pre>
+    </div>
+
+    <p><b>6. Symbol</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">symbol.js</span>
+        </div>
+<pre>
+let sym = Symbol('unique');
+</pre>
+    </div>
+
+    <p><b>7. BigInt</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">bigint.js</span>
+        </div>
+<pre>
+let bigNumber = 123456789012345678901234567890n;
+</pre>
+    </div>
+
+    <h3>Non-Primitive Datatypes</h3>
+
+    <p><b>1. Object</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">object.js</span>
+        </div>
+<pre>
+let obj = {
+    name: "Amit",
+    age: 25
+};
+</pre>
+    </div>
+
+    <p><b>2. Array</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">array.js</span>
+        </div>
+<pre>
+let a = ["red", "green", "blue"];
+</pre>
+    </div>
+
+    <p><b>3. Function</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">function.js</span>
+        </div>
+<pre>
+function fun() {
+    console.log("GeeksforGeeks");
+}
+</pre>
+    </div>
+
+    <h2>Exploring JavaScript Expressions</h2>
+
+    <h3>null === undefined</h3>
+    <div class="console"><pre>
+console.log(null === undefined);
+    </pre></div>
+    <p><b>Result:</b> false</p>
+
+    <h3>5 > 3 > 2</h3>
+    <div class="console"><pre>
+console.log(5 > 3 > 2);
+    </pre></div>
+    <p><b>Result:</b> false</p>
+
+    <h3>[] === []</h3>
+    <div class="console"><pre>
+console.log([] === []);
+    </pre></div>
+    <p><b>Result:</b> false</p>
+
+    <h3>"10" &lt; "9"</h3>
+    <div class="console"><pre>
+console.log("10" < "9");
+    </pre></div>
+    <p><b>Result:</b> true</p>
+
+    <h3>NaN === NaN</h3>
+    <div class="console"><pre>
+console.log(NaN === NaN);
+    </pre></div>
+    <p><b>Result:</b> false</p>
+
+    <h3>true == 1</h3>
+    <div class="console"><pre>
+console.log(true == 1);
+    </pre></div>
+    <p><b>Result:</b> true</p>
+
+    <h3>undefined > 0</h3>
+    <div class="console"><pre>
+console.log(undefined > 0);
+    </pre></div>
+    <p><b>Result:</b> false</p>
+
+    <h3>"5" === 5</h3>
+    <div class="console"><pre>
+console.log("5" === 5);
+    </pre></div>
+    <p><b>Result:</b> false</p>
+
+    <h3>[1, 2] == [1, 2]</h3>
+    <div class="console"><pre>
+console.log([1, 2] == [1, 2]);
+    </pre></div>
+    <p><b>Result:</b> false</p>
+
+    <h3>Infinity > 1000</h3>
+    <div class="console"><pre>
+console.log(Infinity > 1000);
+    </pre></div>
+    <p><b>Result:</b> true</p>
+    </div>
+
+    <div id="operators" class="tab">
+         <h1 style="text-align: center;">JavaScript Operators</h1>
+
+    <p><b>Last Updated :</b> 10 Apr, 2026</p>
+
+    <p>
+        JavaScript operators are symbols or keywords used to perform operations on values and variables.
+        They are the building blocks of JavaScript expressions and can manipulate data in various ways.
+    </p>
+
+    <p>There are various operators supported by JavaScript:</p>
+
+    <h2>1. JavaScript Arithmetic Operators</h2>
+
+    <p>Arithmetic Operators perform mathematical calculations like addition, subtraction, multiplication, etc.</p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">arithmetic.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const sum = 5 + 3; // Addition
+const diff = 10 - 2; // Subtraction
+const p = 4 * 2; // Multiplication
+const q = 8 / 2; // Division
+console.log(sum, diff, p, q);
+</pre>
+    </div>
+
+    <ul>
+        <li>+ adds two numbers.</li>
+        <li>- subtracts the second number from the first.</li>
+        <li>* multiplies two numbers.</li>
+        <li>/ divides the first number by the second.</li>
+    </ul>
+
+    <h2>2. JavaScript Assignment Operators</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">assignment.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let n = 10;
+n += 5;
+n *= 2;
+console.log(n);
+</pre>
+    </div>
+
+    <ul>
+        <li>= assigns a value.</li>
+        <li>+= adds and assigns.</li>
+        <li>*= multiplies and assigns.</li>
+    </ul>
+
+    <h2>3. JavaScript Comparison Operators</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">comparison.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+console.log(10 > 5);
+console.log(10 === "10");
+</pre>
+    </div>
+
+    <ul>
+        <li>&gt; checks greater value.</li>
+        <li>=== checks strict equality.</li>
+        <li>Other: &lt;, &lt;=, &gt;=, !==</li>
+    </ul>
+
+    <h2>4. JavaScript Logical Operators</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">logical.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const a = true, b = false;
+console.log(a && b);
+console.log(a || b);
+</pre>
+    </div>
+
+    <ul>
+        <li>&& returns true if both are true.</li>
+        <li>|| returns true if one is true.</li>
+        <li>! negates the value.</li>
+    </ul>
+
+    <h2>5. JavaScript Bitwise Operators</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">bitwise.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const res = 5 & 1;
+console.log(res);
+</pre>
+    </div>
+
+    <ul>
+        <li>& performs AND</li>
+        <li>| performs OR</li>
+        <li>^ performs XOR</li>
+        <li>~ performs NOT</li>
+    </ul>
+
+    <h2>6. JavaScript Ternary Operator</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">ternary.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const age = 18;
+const status = age >= 18 ? "Adult" : "Minor";
+console.log(status);
+</pre>
+    </div>
+
+    <p>condition ? expression1 : expression2</p>
+
+    <h2>7. JavaScript Comma Operator</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">comma.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let n1, n2;
+const res = (n1 = 1, n2 = 2, n1 + n2);
+console.log(res);
+</pre>
+    </div>
+
+    <p>The result is the rightmost value.</p>
+
+    <h2>8. JavaScript Unary Operators</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">unary.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let x = 5;
+console.log(++x);
+console.log(x--);
+</pre>
+    </div>
+
+    <ul>
+        <li>++ increments value</li>
+        <li>-- decrements value</li>
+        <li>typeof returns type</li>
+    </ul>
+
+    <h2>9. JavaScript Relational Operators</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">relational.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const obj = { length: 10 };
+console.log("length" in obj);
+console.log([] instanceof Array);
+</pre>
+    </div>
+
+    <ul>
+        <li>in checks property existence</li>
+        <li>instanceof checks object type</li>
+    </ul>
+
+    <h2>10. JavaScript BigInt Operators</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">bigint.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const big1 = 123456789012345678901234567890n;
+const big2 = 987654321098765432109876543210n;
+console.log(big1 + big2);
+</pre>
+    </div>
+
+    <h2>11. JavaScript String Operators</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">string.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const s = "Hello" + " " + "World";
+console.log(s);
+</pre>
+    </div>
+
+    <ul>
+        <li>+ concatenates strings</li>
+        <li>+= appends strings</li>
+    </ul>
+
+    <h2>12. JavaScript Chaining Operator (?.)</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">optional-chaining.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const obj = { name: "Aman", address: { city: "Delhi" } };
+console.log(obj.address?.city);
+console.log(obj.contact?.phone);
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+Delhi
+undefined
+    </pre></div>
+
+    <ul>
+        <li>?. safely accesses properties</li>
+        <li>Returns undefined if not found</li>
+    </ul>
+
+    </div>
+
+    <div id="control-statements" class="tab"> 
+        <h1 style="text-align: center;">Control Statements in JavaScript</h1>
+
+    <p><b>Last Updated :</b> 23 Jul, 2025</p>
+
+    <p>
+        JavaScript control statements are used to control the execution of a program based on conditions.
+        If a condition is true, a specific block runs; otherwise, another block executes.
+    </p>
+
+    <h2>Types of Control Statements</h2>
+
+    <ul>
+        <li><b>Conditional Statements:</b> Used for decision-making (YES/NO conditions).</li>
+        <li><b>Iterative Statements:</b> Used to repeat code until a condition is met.</li>
+    </ul>
+
+    <h2>1. If Statement</h2>
+
+    <p>Executes a block of code if a condition is true.</p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">if.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const num = 5;
+
+if (num > 0) {
+    console.log("The number is positive.");
+};
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+The number is positive.
+    </pre></div>
+
+    <h2>2. If-Else Statement</h2>
+
+    <p>Executes one block if condition is true, otherwise another block.</p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">if-else.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let num = -10;
+
+if (num > 0)
+    console.log("The number is positive.");
+else
+    console.log("The number is negative");
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+The number is negative
+    </pre></div>
+
+    <h2>3. Switch Statement</h2>
+
+    <p>Used for multiple condition checks.</p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">switch.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let num = 5;
+
+switch (num) {
+    case 0:
+        console.log("Number is zero.");
+        break;
+    case 1:
+        console.log("Number is one.");
+        break;
+    case 2:
+        console.log("Number is two.");
+        break;
+    default:
+        console.log("Number is greater than 2.");
+};
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+Number is greater than 2.
+    </pre></div>
+
+    <h2>4. Ternary Operator</h2>
+
+    <p>Shortcut for if-else condition.</p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">ternary.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let num = 10;
+
+let result = num >= 0 ? "Positive" : "Negative";
+
+console.log(`The number is ${result}.`);
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+The number is Positive.
+    </pre></div>
+
+    <h2>5. For Loop</h2>
+
+    <p>Repeats code until a condition becomes false.</p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">for-loop.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+for (let i = 0; i <= 10; i++) {
+  if (i % 2 === 0) {
+    console.log(i);
+  }
+};
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+0
+2
+4
+6
+8
+10
+    </pre></div>
+
+    <h2>6. While Loop</h2>
+
+    <p>Runs as long as condition is true.</p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">while.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let i = 1;
+
+while (i <= 5) {
+    console.log(i);
+    i++;
+}
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+1
+2
+3
+4
+5
+    </pre></div>
+
+    <h2>7. Do-While Loop</h2>
+
+    <p>Executes code at least once before checking condition.</p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">do-while.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let i = 1;
+
+do {
+    console.log(i);
+    i++;
+} while (i <= 5);
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+1
+2
+3
+4
+5
+    </pre></div>
+
+    <h2>Conclusion</h2>
+
+    <p>
+        This guide covered if, if-else, switch, ternary operator, for loop, while loop, and do-while loop.
+        These control structures are essential for managing program flow in JavaScript.
+    </p>  
+    </div>
+
+    <div id="arrays" class="tab">
+         <h1 style="text-align: center;">JavaScript Arrays</h1>
+
+    <p><b>Last Updated :</b> 3 Oct, 2025</p>
+
+    <p>
+        In JavaScript, an array is an ordered list of values. Each value (element) has an index starting from 0.
+        Arrays can store numbers, strings, objects, or even other arrays.
+    </p>
+
+    <h2>Example</h2>
+
+    <p>Without array:</p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">variables.js</span>
+        </div>
+<pre>
+let car1 = "Saab";
+let car2 = "Volvo";
+let car3 = "BMW";
+</pre>
+    </div>
+
+    <p>Using array:</p>
+
+    <p>An array can store multiple values in a single variable.</p>
+
+    <h2>1. Create Array using Literal</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">array-literal.js</span>
+        </div>
+<pre>
+// Empty array
+let a = [];
+console.log(a);
+
+// With values
+let b = [10, 20, 30];
+console.log(b);
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+[]
+[10, 20, 30]
+    </pre></div>
+
+    <h2>2. Create using new Keyword</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">array-constructor.js</span>
+        </div>
+<pre>
+let a = new Array(10, 20, 30);
+console.log(a);
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+[10, 20, 30]
+    </pre></div>
+
+    <p><b>Note:</b> Prefer array literal for better performance and readability.</p>
+
+    <h2>Basic Operations on Arrays</h2>
+
+    <h3>1. Access Elements</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">access.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+
+console.log(a[0]);
+console.log(a[1]);
+</pre>
+    </div>
+
+    <h3>2. First Element</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">first.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+let fst = a[0];
+
+console.log("First Item:", fst);
+</pre>
+    </div>
+
+    <h3>3. Last Element</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">last.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+let lst = a[a.length - 1];
+
+console.log("Last Item:", lst);
+</pre>
+    </div>
+
+    <h3>4. Modify Elements</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">modify.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+
+a[1] = "Bootstrap";
+
+console.log(a);
+</pre>
+    </div>
+
+    <h3>5. Add Elements</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">add.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+
+a.push("Node.js");
+a.unshift("Web Development");
+
+console.log(a);
+</pre>
+    </div>
+
+    <h3>6. Remove Elements</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">remove.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+
+a.pop();
+a.shift();
+a.splice(1, 2);
+
+console.log(a);
+</pre>
+    </div>
+
+    <h3>7. Array Length</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">length.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+
+console.log(a.length);
+</pre>
+    </div>
+
+    <h3>8. Change Length</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">resize.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+
+a.length = 7;
+console.log(a);
+
+a.length = 2;
+console.log(a);
+</pre>
+    </div>
+
+    <h3>9. Iterate Array</h3>
+
+    <p><b>For Loop:</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">for-loop.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+
+for (let i = 0; i < a.length; i++) {
+    console.log(a[i]);
+}
+</pre>
+    </div>
+
+    <p><b>forEach Loop:</b></p>
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">foreach.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+
+a.forEach(function(x) {
+    console.log(x);
+});
+</pre>
+    </div>
+
+    <h3>10. Array Concatenation</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">concat.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+let b = ["Node.js", "Express.js"];
+
+let c = a.concat(b);
+
+console.log(c);
+</pre>
+    </div>
+
+    <h3>11. Convert to String</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">tostring.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+
+console.log(a.toString());
+</pre>
+    </div>
+
+    <h3>12. Check Type</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">typeof.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS"];
+
+console.log(typeof a);
+</pre>
+    </div>
+
+    <h2>Recognizing an Array</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">check-array.js</span>
+        </div>
+<pre>
+const courses = ["HTML", "CSS", "JS"];
+
+console.log(Array.isArray(courses));
+console.log(courses instanceof Array);
+</pre>
+    </div>
+
+    <h2>Important Note</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">array-difference.js</span>
+        </div>
+<pre>
+const a1 = [5];
+console.log(a1);
+
+const a2 = new Array(5);
+console.log(a2);
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+[5]
+[empty × 5]
+    </pre></div>
+
+    </div>
+    <div id="array-methods" class="tab">
+         <h1 style="text-align: center;">JavaScript Array Methods</h1>
+
+    <p><b>Last Updated :</b> 5 Aug, 2025</p>
+
+    <p>
+        JavaScript provides a wide variety of array methods to perform tasks like adding, removing,
+        searching, and transforming elements efficiently.
+    </p>
+
+    <h2>1. Array length</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">length.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS", "React"];
+console.log(a.length);
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>4</pre></div>
+
+    <h2>2. toString() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">tostring.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS", "React"];
+console.log(a.toString());
+</pre>
+    </div>
+
+    <h2>3. join() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">join.js</span>
+        </div>
+<pre>
+let a = ["HTML", "CSS", "JS", "React"];
+console.log(a.join('|'));
+</pre>
+    </div>
+
+    <h2>4. delete Operator</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">delete.js</span>
+        </div>
+<pre>
+let emp = {
+    firstName: "Riya",
+    lastName: "Kaur",
+    salary: 40000
+};
+
+console.log(delete emp.salary);
+console.log(emp);
+</pre>
+    </div>
+
+    <h2>5. concat() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">concat.js</span>
+        </div>
+<pre>
+let a1 = [11, 12, 13];
+let a2 = [14, 15, 16];
+
+let newArr = a1.concat(a2);
+console.log(newArr);
+</pre>
+    </div>
+
+    <h2>6. flat() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">flat.js</span>
+        </div>
+<pre>
+const a1 = [['1','2'], ['3',['4','5']]];
+const a2 = a1.flat(Infinity);
+console.log(a2);
+</pre>
+    </div>
+
+    <h2>7. push() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">push.js</span>
+        </div>
+<pre>
+let a = [10, 20, 30];
+a.push(40, 50);
+console.log(a);
+</pre>
+    </div>
+
+    <h2>8. unshift() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">unshift.js</span>
+        </div>
+<pre>
+let a = [20, 30];
+a.unshift(10);
+console.log(a);
+</pre>
+    </div>
+
+    <h2>9. pop() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">pop.js</span>
+        </div>
+<pre>
+let a = [10, 20, 30];
+a.pop();
+console.log(a);
+</pre>
+    </div>
+
+    <h2>10. shift() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">shift.js</span>
+        </div>
+<pre>
+let a = [10, 20, 30];
+a.shift();
+console.log(a);
+</pre>
+    </div>
+
+    <h2>11. splice() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">splice.js</span>
+        </div>
+<pre>
+let a = [20, 30, 40, 50];
+a.splice(1, 2);
+a.splice(1, 0, 3, 4);
+console.log(a);
+</pre>
+    </div>
+
+    <h2>12. slice() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">slice.js</span>
+        </div>
+<pre>
+let a = [1, 2, 3, 4, 5];
+let res = a.slice(1, 4);
+console.log(res);
+</pre>
+    </div>
+
+    <h2>13. some() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">some.js</span>
+        </div>
+<pre>
+let a = [1, 2, 3, 4];
+let res = a.some(val => val > 3);
+console.log(res);
+</pre>
+    </div>
+
+    <h2>14. map() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">map.js</span>
+        </div>
+<pre>
+let a = [4, 9, 16];
+let res = a.map(x => Math.sqrt(x));
+console.log(res);
+</pre>
+    </div>
+
+    <h2>15. filter() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">filter.js</span>
+        </div>
+<pre>
+let a = [1, 2, 3, 4, 5];
+let res = a.filter(num => num > 2);
+console.log(res);
+</pre>
+    </div>
+
+    <h2>16. reduce() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">reduce.js</span>
+        </div>
+<pre>
+let a = [10, 5, 2];
+let res = a.reduce((tot, num) => tot + num);
+console.log(res);
+</pre>
+    </div>
+
+    <h2>17. reverse() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">reverse.js</span>
+        </div>
+<pre>
+let a = [1, 2, 3];
+a.reverse();
+console.log(a);
+</pre>
+    </div>
+
+    <h2>18. values() Method</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">values.js</span>
+        </div>
+<pre>
+let a = ["Apple", "Banana"];
+
+for (const val of a.values()) {
+    console.log(val);
+}
+</pre>
+    </div>
+    </div>
+    <div id="strings" class="tab">
+         <h1 style="text-align: center;">JavaScript Strings</h1>
+
+    <p><b>Last Updated :</b> 25 Sep, 2025</p>
+
+    <p>
+        A JavaScript string is a sequence of characters used to represent text.
+        Strings are immutable and JavaScript does not have a separate character type.
+    </p>
+
+    <h2>Create using Literals (Recommended)</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">string-literal.js</span>
+        </div>
+<pre>
+let s1 = 'abcd';
+console.log(s1);
+
+let s2 = "abcd";
+console.log(s2);
+</pre>
+    </div>
+
+    <p><b>Output:</b></p>
+    <div class="console"><pre>
+abcd
+abcd
+    </pre></div>
+
+    <h2>Create using Constructor</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">string-constructor.js</span>
+        </div>
+<pre>
+let s = new String('abcd');
+console.log(s);
+</pre>
+    </div>
+
+    <h2>Template Literals</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">template.js</span>
+        </div>
+<pre>
+let s1 = 'gfg';
+let s2 = `You are learning from ${s1}`;
+
+console.log(s2);
+</pre>
+    </div>
+
+    <h2>Empty String</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">empty.js</span>
+        </div>
+<pre>
+let s1 = '';
+let s2 = "";
+
+console.log(s1);
+console.log(s2);
+</pre>
+    </div>
+
+    <h2>Multiline Strings</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">multiline.js</span>
+        </div>
+<pre>
+let s = `
+This is a
+multiline
+string`;
+
+console.log(s);
+</pre>
+    </div>
+
+    <h2>Basic Operations</h2>
+
+    <h3>1. String Length</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">length.js</span>
+        </div>
+<pre>
+let s = 'JavaScript';
+console.log(s.length);
+</pre>
+    </div>
+
+    <h3>2. Concatenation</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">concat.js</span>
+        </div>
+<pre>
+let s1 = 'Java';
+let s2 = 'Script';
+
+console.log(s1 + s2);
+</pre>
+    </div>
+
+    <h3>3. Escape Characters</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">escape.js</span>
+        </div>
+<pre>
+const s1 = "\'GfG\'";
+const s2 = "\"GfG\"";
+const s3 = "\\GfG\\";
+
+console.log(s1);
+console.log(s2);
+console.log(s3);
+</pre>
+    </div>
+
+    <h3>4. Breaking Long Strings</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">break-string.js</span>
+        </div>
+<pre>
+const s = "'GeeksforGeeks' is " +
+" a learning portal";
+
+console.log(s);
+</pre>
+    </div>
+
+    <h3>5. Substring</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">substring.js</span>
+        </div>
+<pre>
+let s1 = 'JavaScript Tutorial';
+let s2 = s1.substring(0, 10);
+
+console.log(s2);
+</pre>
+    </div>
+
+    <h3>6. Uppercase & Lowercase</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">case.js</span>
+        </div>
+<pre>
+let s = 'JavaScript';
+
+console.log(s.toUpperCase());
+console.log(s.toLowerCase());
+</pre>
+    </div>
+
+    <h3>7. indexOf()</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">indexof.js</span>
+        </div>
+<pre>
+let s = 'def abc abc';
+
+console.log(s.indexOf('abc'));
+</pre>
+    </div>
+
+    <h3>8. replace()</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">replace.js</span>
+        </div>
+<pre>
+let s = 'Learn HTML and HTML';
+
+console.log(s.replace(/HTML/g, 'JS'));
+</pre>
+    </div>
+
+    <h3>9. trim()</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">trim.js</span>
+        </div>
+<pre>
+let s = '   Hello JS   ';
+
+console.log(s.trim());
+</pre>
+    </div>
+
+    <h3>10. Access Characters</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">char.js</span>
+        </div>
+<pre>
+let s = 'JavaScript';
+
+console.log(s[4]);
+console.log(s.charAt(4));
+</pre>
+    </div>
+
+    <h3>11. String Comparison</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">compare.js</span>
+        </div>
+<pre>
+let s1 = "Ajay";
+let s2 = new String("Ajay");
+
+console.log(s1 == s2);
+console.log(s1 === s2);
+console.log(s1.localeCompare(s2));
+</pre>
+    </div>
+
+    <h3>12. String Objects</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="file">object.js</span>
+        </div>
+<pre>
+const str1 = new String("GeeksforGeeks");
+const str2 = "GeeksforGeeks";
+
+console.log(str1 == str2);
+console.log(str1 === str2);
+</pre>
+    </div>  
+    </div>
+
+    <div id="string-methods" class="tab">
+         <h1 style="text-align: center;">JavaScript String Methods</h1>
+
+    <p><b>Last Updated :</b> 14 Aug, 2025</p>
+
+    <p>
+        JavaScript provides a variety of built-in methods to work with strings — allowing you to extract, modify, search, and format text easily.
+    </p>
+
+    <h2>slice()</h2>
+    <div class="console">
+<pre>
+let A = 'Geeks for Geeks';
+
+let b = A.slice(0, 5);
+let c = A.slice(6, 9);
+let d = A.slice(10);
+
+console.log(b);
+console.log(c);
+console.log(d);
+</pre>
+    </div>
+
+    <h2>substring()</h2>
+    <div class="console">
+<pre>
+let str = "Mind, Power, Soul";
+
+let part = str.substring(6, 11);
+console.log(part);
+</pre>
+    </div>
+
+    <h2>substr()</h2>
+    <div class="console">
+<pre>
+let str = "Mind, Power, Soul";
+
+let part = str.substr(6, 5);
+console.log(part);
+</pre>
+    </div>
+
+    <h2>replace()</h2>
+    <div class="console">
+<pre>
+let str = "Mind, Power, Soul";
+
+let part = str.replace("Power", "Space");
+console.log(part);
+</pre>
+    </div>
+
+    <h2>replaceAll()</h2>
+    <div class="console">
+<pre>
+let str = "Mind, Power, Power, Soul";
+
+let part = str.replaceAll("Power", "Space");
+console.log(part);
+</pre>
+    </div>
+
+    <h2>toUpperCase()</h2>
+    <div class="console">
+<pre>
+let geeks = 'stands-for-GeeksforGeeks';
+
+console.log(geeks.toUpperCase());
+</pre>
+    </div>
+
+    <h2>toLowerCase()</h2>
+    <div class="console">
+<pre>
+let geeks = 'stands-for-GeeksforGeeks';
+
+console.log(geeks.toLowerCase());
+</pre>
+    </div>
+
+    <h2>concat()</h2>
+    <div class="console">
+<pre>
+let gfg = 'GFG ';
+let geeks = 'stands for GeeksforGeeks';
+
+console.log(gfg.concat(geeks));
+</pre>
+    </div>
+
+    <h2>trim()</h2>
+    <div class="console">
+<pre>
+let gfg = 'GFG    ';
+
+let newGfg = gfg.trim();
+
+console.log(gfg.length);
+console.log(newGfg.length);
+</pre>
+    </div>
+
+    <h2>trimStart()</h2>
+    <div class="console">
+<pre>
+let str = "  Soul";
+
+console.log(str);
+
+let part = str.trimStart();
+console.log(part);
+</pre>
+    </div>
+
+    <h2>trimEnd()</h2>
+    <div class="console">
+<pre>
+let str = "Soul  ";
+
+console.log(str);
+
+let part = str.trimEnd();
+console.log(part);
+</pre>
+    </div>
+
+    <h2>padStart()</h2>
+    <div class="console">
+<pre>
+let stone = "Soul";
+
+stone = stone.padStart(9, "Mind ");
+
+console.log(stone);
+</pre>
+    </div>
+
+    <h2>padEnd()</h2>
+    <div class="console">
+<pre>
+let stone = "Soul";
+
+stone = stone.padEnd(10, " Power");
+
+console.log(stone);
+</pre>
+    </div>
+
+    <h2>charAt()</h2>
+    <div class="console">
+<pre>
+let gfg = 'GeeksforGeeks';
+
+console.log(gfg.charAt(0));
+console.log(gfg.charAt(5));
+</pre>
+    </div>
+
+    <h2>charCodeAt()</h2>
+    <div class="console">
+<pre>
+let gfg = 'GeeksforGeeks';
+
+console.log(gfg.charCodeAt(0));
+console.log(gfg.charCodeAt(5));
+</pre>
+    </div>
+
+    <h2>split()</h2>
+    <div class="console">
+<pre>
+let geeks = 'stands-for-GeeksforGeeks';
+
+console.log(geeks.split('-'));
+</pre>
+    </div>
+
+    <h2>More JavaScript String Methods</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
+        <tr>
+            <th>Method</th>
+            <th>Description</th>
+        </tr>
+
+        <tr><td>includes()</td><td>Checks if string contains value</td></tr>
+        <tr><td>indexOf()</td><td>Returns first occurrence index</td></tr>
+        <tr><td>lastIndexOf()</td><td>Returns last occurrence index</td></tr>
+        <tr><td>startsWith()</td><td>Checks if string starts with value</td></tr>
+        <tr><td>endsWith()</td><td>Checks if string ends with value</td></tr>
+        <tr><td>repeat()</td><td>Repeats string multiple times</td></tr>
+        <tr><td>search()</td><td>Searches using regex</td></tr>
+        <tr><td>match()</td><td>Matches string with regex</td></tr>
+        <tr><td>localeCompare()</td><td>Compares strings</td></tr>
+        <tr><td>valueOf()</td><td>Returns primitive value</td></tr>
+    </table>
+    </div>
+
+    <div id="functions" class="tab">
+        <h1 style="text-align: center;">Functions in JavaScript</h1>
+
+    <p><b>Last Updated :</b> 22 Jan, 2026</p>
+
+    <p>
+        Functions in JavaScript are reusable blocks of code designed to perform specific tasks.
+        They help organize, reuse, and modularize code efficiently.
+    </p>
+
+    <h2>Understanding Functions</h2>
+
+    <div class="console">
+<pre>
+function greet(name) {
+  console.log("Hello " + name);
+}
+
+greet("Alice");
+</pre>
+    </div>
+
+    <p><b>Parameter:</b> name</p>
+    <p><b>Argument:</b> "Alice"</p>
+
+    <h2>Default Parameters</h2>
+
+    <div class="console">
+<pre>
+function greet(name = "Guest") {
+  console.log("Hello, " + name);
+}
+
+greet();
+greet("Aman");
+</pre>
+    </div>
+
+    <h2>Return Statement</h2>
+
+    <div class="console">
+<pre>
+function add(a, b) {
+  return a + b;
+}
+
+let result = add(5, 10);
+console.log(result);
+</pre>
+    </div>
+
+    <h2>Types of Functions</h2>
+
+    <h3>1. Named Function</h3>
+    <div class="console"><pre>
+function greet() {
+  return "Hello!";
+}
+console.log(greet());
+    </pre></div>
+
+    <h3>2. Anonymous Function</h3>
+    <div class="console"><pre>
+const greet = function() {
+  return "Hi there!";
+};
+console.log(greet());
+    </pre></div>
+
+    <h3>3. Function Expression</h3>
+    <div class="console"><pre>
+const add = function(a, b) {
+  return a + b;
+};
+console.log(add(2, 3));
+    </pre></div>
+
+    <h3>4. Arrow Function</h3>
+    <div class="console"><pre>
+const square = n => n * n;
+console.log(square(4));
+    </pre></div>
+
+    <h3>5. IIFE</h3>
+    <div class="console"><pre>
+(function () {
+    console.log("Runs immediately!");
+})();
+    </pre></div>
+
+    <h3>6. Callback Function</h3>
+    <div class="console"><pre>
+function num(n, callback) {
+    return callback(n);
+}
+
+const double = (n) => n * 2;
+
+console.log(num(5, double));
+    </pre></div>
+
+    <h3>7. Constructor Function</h3>
+    <div class="console"><pre>
+function Person(name, age) {
+  this.name = name;
+  this.age = age;
+}
+
+const user = new Person("Neha", 22);
+console.log(user.name);
+    </pre></div>
+
+    <h3>8. Async Function</h3>
+    <div class="console"><pre>
+async function fetchData() {
+  return "Data fetched!";
+}
+
+fetchData().then(console.log);
+    </pre></div>
+
+    <h3>9. Generator Function</h3>
+    <div class="console"><pre>
+function* numbers() {
+  yield 1;
+  yield 2;
+  yield 3;
+}
+
+const gen = numbers();
+console.log(gen.next().value);
+    </pre></div>
+
+    <h3>10. Recursive Function</h3>
+    <div class="console"><pre>
+function factorial(n) {
+  if (n === 0) return 1;
+  return n * factorial(n - 1);
+}
+console.log(factorial(5));
+    </pre></div>
+
+    <h3>11. Higher-Order Function</h3>
+    <div class="console"><pre>
+function multiplyBy(factor) {
+  return function(num) {
+    return num * factor;
+  };
+}
+
+const double = multiplyBy(2);
+console.log(double(5));
+    </pre></div>
+
+    <h3>12. Nested Functions</h3>
+    <div class="console"><pre>
+function outerFun(a) {
+    function innerFun(b) {
+        return a + b;
+    }
+    return innerFun;
+}
+
+const addTen = outerFun(10);
+console.log(addTen(5));
+    </pre></div>
+
+    <h3>13. Pure Functions</h3>
+    <div class="console"><pre>
+function pureAdd(a, b) {
+    return a + b;
+}
+
+console.log(pureAdd(2, 3));
+    </pre></div>
+
+    <h3>14. Default Parameter Function</h3>
+    <div class="console"><pre>
+function greet(name = "Guest") {
+  return "Hello, " + name;
+}
+
+console.log(greet());
+console.log(greet("Aman"));
+    </pre></div>
+
+    <h3>15. Rest Parameter Function</h3>
+    <div class="console"><pre>
+function sum(...nums) {
+  return nums.reduce((a, b) => a + b, 0);
+}
+
+console.log(sum(1, 2, 3, 4));
+    </pre></div>
+
+    <h2>Key Points</h2>
+    <ul>
+        <li>Functions help reuse code efficiently.</li>
+        <li>They improve readability and structure.</li>
+        <li>Support multiple styles like arrow, async, and callbacks.</li>
+    </ul>
+    
+    </div>
+
+    <div id="function-expressions" class="tab">
+        <h1 style="text-align: center;">JavaScript Function Expression</h1>
+
+    <p><b>Last Updated :</b> 23 Jan, 2026</p>
+
+    <p>
+        A function expression is a way to define a function by assigning it to a variable 
+        or using it inside an expression. It allows functions to be stored, passed, and executed dynamically.
+    </p>
+
+    <ul>
+        <li>Can be named or anonymous</li>
+        <li>Not hoisted (usable only after definition)</li>
+        <li>Used in callbacks and closures</li>
+        <li>Helps encapsulate functionality</li>
+    </ul>
+
+    <h2>Example</h2>
+
+    <div class="console">
+<pre>
+const greet = function(name) {
+    return `Hello, ${name}!`;
+};
+
+console.log(greet("Steven"));
+</pre>
+    </div>
+
+    <h2>Syntax</h2>
+
+    <div class="console">
+<pre>
+const fName = function(params) {
+    // function body
+};
+</pre>
+    </div>
+
+    <ul>
+        <li><b>fName:</b> Variable storing function</li>
+        <li><b>params:</b> Optional parameters</li>
+        <li><b>body:</b> Logic to execute</li>
+    </ul>
+
+    <h2>Named vs Anonymous Function Expressions</h2>
+
+    <h3>Anonymous Function</h3>
+    <div class="console">
+<pre>
+const sum = function(a, b) {
+    return a + b;
+};
+
+console.log(sum(5, 3));
+</pre>
+    </div>
+
+    <h3>Named Function</h3>
+    <div class="console">
+<pre>
+const factorial = function fact(n) {
+    if (n === 0) return 1;
+    return n * fact(n - 1);
+};
+
+console.log(factorial(5));
+</pre>
+    </div>
+
+    <h2>Use Cases</h2>
+
+    <h3>1. Storing in Variables</h3>
+    <div class="console">
+<pre>
+const add = function(x, y) {
+    return x + y;
+};
+
+console.log(add(3, 5));
+</pre>
+    </div>
+
+    <h3>2. Callback Functions</h3>
+    <div class="console">
+<pre>
+setTimeout(function() {
+    console.log("This runs after 3 seconds");
+}, 3000);
+</pre>
+    </div>
+
+    <h3>3. Event Handlers</h3>
+    <div class="console">
+<pre>
+document.querySelector("button").addEventListener("click", function() {
+    console.log("Button clicked!");
+});
+</pre>
+    </div>
+
+    <h3>4. Self-Invoking Function</h3>
+    <div class="console">
+<pre>
+(function() {
+    console.log("This runs immediately!");
+})();
+</pre>
+    </div>
+
+    <h2>Advantages</h2>
+
+    <ul>
+        <li>Flexible usage (callbacks, events, expressions)</li>
+        <li>Encapsulation (avoids global scope pollution)</li>
+        <li>Better execution control</li>
+    </ul>
+
+    <h2>Arrow Functions (Modern Way)</h2>
+
+    <div class="console">
+<pre>
+const arrowFunc = (a, b) => a + b;
+
+console.log(arrowFunc(5, 7));
+</pre>
+    </div>
+
+    <ul>
+        <li>Short syntax</li>
+        <li>Implicit return</li>
+        <li>No own <code>this</code> binding</li>
+    </ul>
+
+    <h2>Difference: Function Expression vs Declaration</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
+        <tr>
+            <th>Function Expression</th>
+            <th>Function Declaration</th>
+        </tr>
+
+        <tr>
+            <td>Not hoisted</td>
+            <td>Hoisted</td>
+        </tr>
+
+        <tr>
+            <td>Can be stored in variables</td>
+            <td>Standalone functions</td>
+        </tr>
+
+        <tr>
+            <td>Used in callbacks</td>
+            <td>Used for reusable logic</td>
+        </tr>
+
+        <tr>
+            <td>Defined inside expressions</td>
+            <td>Declared using function keyword</td>
+        </tr>
+    </table>
+    </div>
+    <div id="function-overloading" class="tab">
+         <h1 style="text-align: center;">Function Overloading in JavaScript</h1>
+
+    <p><b>Last Updated :</b> 18 Sep, 2024</p>
+
+    <p>
+        Function Overloading is a feature in many object-oriented programming languages where multiple functions 
+        can have the same name but different parameters. However, JavaScript does not support function overloading directly.
+    </p>
+
+    <p>
+        In JavaScript, if multiple functions have the same name, the last declared function overrides the previous ones. 
+        This happens because functions are treated as objects, and redefining a function replaces the reference.
+    </p>
+
+    <h2>Example: JavaScript Does Not Support Function Overloading</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">function-overloading.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function foo(arg1) {
+    console.log(arg1);
+}
+
+/* This function overrides the above function */
+function foo(arg1, arg2) {
+    console.log(arg1, arg2);
+}
+
+// Driver code
+foo("Geeks");
+</pre>
+    </div>
+
+    <h2>Output</h2>
+    <p>Geeks undefined</p>
+
+    <h2>Explanation</h2>
+    <p>
+        The second function replaces the first one. When calling foo("Geeks"), only one argument is passed, 
+        so the second parameter becomes undefined.
+    </p>
+
+    <h2>Custom Implementation of Function Overloading</h2>
+    <p>
+        Although JavaScript does not support function overloading natively, we can simulate it by checking 
+        the number and type of arguments.
+    </p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">custom-overloading.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+// Creating a class
+class foo {
+
+    overloadableFunction() {
+
+        let function1 = function (arg1) {
+            console.log("Function1 called with arguments: " + arg1);
+            return arg1;
+        };
+
+        let function2 = function (arg1, arg2) {
+            console.log("Function2 called with arguments: " + arg1 + " and " + arg2);
+            return arg1 + arg2;
+        };
+
+        let function3 = function (arg1) {
+            let result = "";
+
+            for (let i = 0; i < arg1.length; i++) {
+                result += arg1[i];
+            }
+
+            console.log("Function3 called with array:", arg1);
+            return result;
+        };
+
+        if (arguments.length === 1 && Array.isArray(arguments[0])) {
+            return function3(arguments[0]);
+        } else if (arguments.length === 2) {
+            return function2(arguments[0], arguments[1]);
+        } else if (arguments.length === 1) {
+            return function1(arguments[0]);
+        }
+    }
+}
+
+// Driver Code
+let object = new foo();
+
+console.log(object.overloadableFunction("Geeks"));
+console.log(object.overloadableFunction("Geeks", "for"));
+console.log(object.overloadableFunction(["Geeks", "for", "Geeks"]));
+</pre>
+    </div>
+
+    <h2>Output</h2>
+    <ul>
+        <li>Function1 called with arguments : Geeks</li>
+        <li>Geeks</li>
+        <li>Function2 called with arguments : Geeks and for</li>
+        <li>Geeksfor</li>
+        <li>Function3 called with array : [Geeks, for, Geeks]</li>
+        <li>GeeksforGeeks</li>
+    </ul>
+
+    <h2>Key Points</h2>
+    <ul>
+        <li>JavaScript does not support function overloading directly.</li>
+        <li>The last declared function overrides previous ones.</li>
+        <li>We can simulate overloading using arguments or type checking.</li>
+        <li>Useful techniques include arguments object, rest parameters, and condition checks.</li>
+    </ul>
+    </div>
+    <div id="objects" class="tab">  
+        <h1 style="text-align: center;">Objects in JavaScript</h1>
+
+    <p><b>Last Updated :</b> 16 Jan, 2026</p>
+
+    <p>
+        An object is a dynamic data structure that stores related data as key-value pairs, 
+        where each key uniquely identifies its value.
+    </p>
+
+    <p>
+        The values of properties can be primitives, objects, or functions (called methods when inside objects).
+        Objects are mutable and dynamic, meaning properties can be added, modified, or deleted anytime.
+    </p>
+
+    <h2>Ways to Create Objects</h2>
+
+    <h3>1. Using Object Literal</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">object-literal.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj = {
+    name: "Sourav",
+    age: 23,
+    job: "Developer"
+};
+
+console.log(obj);
+</pre>
+    </div>
+
+    <h3>2. Using new Object() Constructor</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">object-constructor.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj = new Object();
+
+obj.name = "Sourav";
+obj.age = 23;
+obj.job = "Developer";
+
+console.log(obj);
+</pre>
+    </div>
+
+    <h2>Basic Operations on Objects</h2>
+
+    <h3>1. Accessing Properties</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">access-object.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj = { name: "Sourav", age: 23 };
+
+console.log(obj.name);     // Dot notation
+console.log(obj["age"]);   // Bracket notation
+</pre>
+    </div>
+
+    <h3>2. Modifying Properties</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">modify-object.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj = { name: "Sourav", age: 22 };
+
+obj.age = 23;
+
+console.log(obj);
+</pre>
+    </div>
+
+    <h3>3. Adding Properties</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">add-property.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj = { model: "Tesla" };
+
+obj.color = "Red";
+
+console.log(obj);
+</pre>
+    </div>
+
+    <h3>4. Removing Properties</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">delete-property.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj = { model: "Tesla", color: "Red"};
+
+delete obj.color;
+
+console.log(obj);
+</pre>
+    </div>
+
+    <h3>5. Checking Property</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">check-property.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj = { model: "Tesla" };
+
+console.log("color" in obj);
+console.log(obj.hasOwnProperty("model"));
+</pre>
+    </div>
+
+    <h3>6. Iterating Object</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">loop-object.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj = { name: "Sourav", age: 23 };
+
+for (let key in obj) {
+    console.log(key + ": " + obj[key]);
+}
+</pre>
+    </div>
+
+    <h3>7. Merging Objects</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">merge-object.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj1 = { name: "Sourav" };
+let obj2 = { age: 23 };
+
+let obj3 = { ...obj1, ...obj2 };
+
+console.log(obj3);
+</pre>
+    </div>
+
+    <h3>8. Object Length</h3>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">object-length.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj = { name: "Sourav", age: 23 };
+
+console.log(Object.keys(obj).length);
+</pre>
+    </div>
+
+    <h2>Check if Value is Object</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">check-object.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let obj = { name: "Sourav" };
+
+console.log(typeof obj === "object" && obj !== null);
+</pre>
+    </div>
+
+    <h2>Key Differences: {} vs new Object()</h2>
+
+    <ul>
+        <li><b>Object Literal ({})</b> is simple, fast, and widely used.</li>
+        <li><b>new Object()</b> is slower and rarely used.</li>
+        <li>Literal syntax is cleaner and easier to read.</li>
+    </ul>
+
+    <h2>Object vs Map</h2>
+
+    <ul>
+        <li>Object keys are mostly strings or symbols.</li>
+        <li>Map allows keys of any type.</li>
+        <li>Map maintains insertion order.</li>
+        <li>Map has built-in size property.</li>
+    </ul>
+
+    <h2>Key Points</h2>
+
+    <ul>
+        <li>Objects store data in key-value pairs.</li>
+        <li>They are mutable and dynamic.</li>
+        <li>Use {} instead of new Object() for better performance.</li>
+        <li>Used heavily in real-world applications like APIs and data handling.</li>
+    </ul>
+    </div>
+    <div id="constructors" class="tab">
+        <h1 style="text-align: center;">JavaScript Object Constructors</h1>
+
+    <p><b>Last Updated :</b> 20 Jan, 2026</p>
+
+    <p>
+    An object in JavaScript is a collection of related data and functionality stored as key–value pairs, where values can be variables or functions (methods).
+    </p>
+
+    <ul>
+        <li>Objects group related properties and behaviors into a single structure.</li>
+        <li>All JavaScript values are objects except primitive types.</li>
+    </ul>
+
+    <h2>Object Example</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">object-example.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const GFG = {
+    subject: "programming",
+    language: "JavaScript",
+};
+</pre>
+    </div>
+
+    <h2>Object Constructor</h2>
+
+    <p>
+    A constructor function is used with the <b>new</b> keyword to create multiple objects with the same structure.
+    </p>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">constructor.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function Person(name, age) {
+    this.name = name;
+    this.age = age;
+    this.sayHello = function() {
+        console.log(`My name is ${this.name} and I am ${this.age} years old.`);
+    };
+}
+</pre>
+    </div>
+
+    <h2>Understanding "this" Keyword</h2>
+
+    <ul>
+        <li>Refers to the current object.</li>
+        <li>Depends on how the function is called.</li>
+        <li>Used to access object properties.</li>
+    </ul>
+
+    <h2>Adding Properties to an Object</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">add-property.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const GFG = {
+    articles: "computer science",
+    quantity: 3000,
+};
+
+GFG.subject = "JavaScript";
+GFG["level"] = "Beginner";
+</pre>
+    </div>
+
+    <h2>Adding Properties in Constructor</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">constructor-property.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function GFG(a, b, c) {
+    this.A = a;
+    this.B = b;
+    this.C = c;
+    this.G = "GEEK";
+}
+</pre>
+    </div>
+
+    <h2>Adding Method to Object</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">object-method.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+GFG.sum = function () {
+    return this.A + this.B;
+};
+</pre>
+    </div>
+
+    <h2>Adding Method in Constructor</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">constructor-method.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function GFG(a, b, c) {
+    this.A = a;
+    this.B = b;
+    this.C = c;
+    this.sum = function () {
+        return this.A + this.B;
+    };
+}
+</pre>
+    </div>
+
+    <h2>Object Creation Methods</h2>
+
+    <ul>
+        <li><b>Using new keyword:</b> let obj = new Object();</li>
+        <li><b>Using literal:</b> let obj = {};</li>
+    </ul>
+
+    <h2>Example 1: Using new Object()</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">new-object.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let gfg = new Object();
+
+gfg.a = "JavaScript";
+gfg.b = "GeeksforGeeks";
+</pre>
+    </div>
+
+    <h2>Example 2: Using Object Literal</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">literal-object.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let gfg = {};
+
+gfg["a"] = "JavaScript";
+gfg["b"] = "GeeksforGeeks";
+</pre>
+    </div>
+
+    <h2>Example 3: Method Inside Object</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">method-object.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let gfg = new Object();
+
+gfg.a = "JavaScript";
+gfg.b = "GeeksforGeeks";
+
+gfg.c = function () {
+    return gfg.a + " " + gfg.b;
+};
+</pre>
+    </div>
+
+    <h2>Example 4: Function Reference</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">function-ref.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let gfg = {};
+
+gfg.a = "JavaScript";
+gfg.b = "GeeksforGeeks";
+
+gfg.c = add;
+
+function add() {
+    return gfg.a + " " + gfg.b;
+}
+</pre>
+    </div>
+
+    <h2>Key Points</h2>
+    <ul>
+        <li>Constructors help create multiple similar objects.</li>
+        <li><b>this</b> keyword refers to the current object.</li>
+        <li>Use object literal {} for simplicity.</li>
+        <li>Use constructor functions for reusable templates.</li>
+    </ul>
+
+    <h2>Supported Browsers</h2>
+    <ul>
+        <li>Google Chrome</li>
+        <li>Edge</li>
+        <li>Firefox</li>
+        <li>Safari</li>
+        <li>Opera</li>
+    </ul>
+
+    </div>
+
+    <div id="asynchronous" class="tab">  
+        <h1 style="text-align: center;">Asynchronous JavaScript</h1>
+
+    <p><b>Last Updated :</b> 3 Sep, 2025</p>
+
+    <p>
+    Asynchronous JavaScript allows non-blocking execution of tasks, improving performance and responsiveness in web applications.
+    JavaScript is single-threaded and executes code one at a time, but async techniques allow it to handle time-consuming operations efficiently.
+    </p>
+
+    <h2>Approaches to Handle Asynchronous JavaScript</h2>
+
+    <h2>1. Using Callback</h2>
+
+    <p>
+    Callbacks are functions passed as arguments and executed after an asynchronous task is completed.
+    </p>
+
+    <h3>Syntax</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">callback-syntax.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function myFunction(param1, param2, callback) {
+    // Do some work...
+    callback(result);
+}
+</pre>
+    </div>
+
+    <h3>Example</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">callback-example.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function myFunction(callback) {
+    setTimeout(() => {
+        const data = { name: "Aman", age: 21 };
+        callback(data);
+    }, 3000);
+}
+
+myFunction((data) => {
+    console.log("Data:", data);
+});
+</pre>
+    </div>
+
+    <p><b>Output (after 3 seconds):</b></p>
+    <pre>Data: { name: 'Aman', age: 21 }</pre>
+
+    <h2>2. Using Promises</h2>
+
+    <p>
+    Promises represent the completion (or failure) of an asynchronous operation and provide better handling using 
+    <b>.then()</b> and <b>.catch()</b>.
+    </p>
+
+    <h3>Syntax</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">promise-syntax.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let promise = new Promise(function(resolve, reject){
+    // do something
+});
+</pre>
+    </div>
+
+    <h3>Example</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">promise-example.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function mydata() {
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            const data = { name: "Rohit", age: 23 };
+            resolve(data);
+        }, 2000);
+    });
+}
+
+mydata()
+    .then((data) => {
+        console.log("Data:", data);
+    })
+    .catch((error) => {
+        console.error("Error:", error);
+    });
+</pre>
+    </div>
+
+    <p><b>Output (after 2 seconds):</b></p>
+    <pre>Data: { name: 'Rohit', age: 23 }</pre>
+
+    <h2>Key Points</h2>
+    <ul>
+        <li>JavaScript is single-threaded but can handle async tasks.</li>
+        <li>Callbacks are simple but can lead to callback hell.</li>
+        <li>Promises provide cleaner and better error handling.</li>
+        <li>Used for APIs, timers, and file operations.</li>
+    </ul>
+
+    <h2>Supported Browsers</h2>
+    <ul>
+        <li>Google Chrome</li>
+        <li>Edge</li>
+        <li>Firefox</li>
+        <li>Safari</li>
+        <li>Opera</li>
+    </ul>
+  
+    </div>
+
+    <div id="callbacks" class="tab">
+        <h1 style="text-align: center;">JavaScript Callbacks</h1>
+
+    <p><b>Last Updated :</b> 17 Jan, 2026</p>
+
+    <p>
+    A callback function is a function that is passed as an argument to another function and executed later.
+    </p>
+
+    <ul>
+        <li>A function can accept another function as a parameter.</li>
+        <li>Callbacks allow execution at a later time.</li>
+        <li>They run after another function finishes.</li>
+    </ul>
+
+    <h2>Basic Example</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">callback-basic.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function greet(name, callback) {
+    console.log("Hello, " + name);
+    callback();
+}
+
+function sayBye() {
+    console.log("Goodbye!");
+}
+
+greet("Ajay", sayBye);
+</pre>
+    </div>
+
+    <p>
+    Here, <b>sayBye()</b> is passed as a callback and executes after greeting.
+    </p>
+
+    <h2>Working of Callbacks</h2>
+
+    <p>
+    JavaScript runs code synchronously, but callbacks help delay execution until a task is completed.
+    </p>
+
+    <h2>Callbacks for Asynchronous Execution</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">async-callback.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+console.log("Start");
+
+setTimeout(function () {
+    console.log("Inside setTimeout");
+}, 2000);
+
+console.log("End");
+</pre>
+    </div>
+
+    <p>
+    <b>setTimeout()</b> runs after 2 seconds while the rest of the code executes immediately.
+    </p>
+
+    <h2>Uses of Callbacks</h2>
+
+    <h3>1. Handling Operations</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">callback-operation.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function calc(a, b, callback) {
+    return callback(a, b);
+}
+
+function add(x, y) {
+    return x + y;
+}
+
+function mul(x, y) {
+    return x * y;
+}
+
+console.log(calc(5, 3, add));
+console.log(calc(5, 3, mul));
+</pre>
+    </div>
+
+    <h3>2. Event Listeners</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">event-callback.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+document.getElementById("myButton").addEventListener("click", function () {
+    console.log("Button clicked!");
+});
+</pre>
+    </div>
+
+    <h3>3. API Calls</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">api-callback.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function fetchData(callback) {
+    fetch("https://jsonplaceholder.typicode.com/todos/1")
+        .then(response => response.json())
+        .then(data => callback(data))
+        .catch(error => console.error("Error:", error));
+}
+
+function handle(data) {
+    console.log("Fetched Data:", data);
+}
+
+fetchData(handle);
+</pre>
+    </div>
+
+    <h2>Problems with Callbacks</h2>
+
+    <h3>1. Callback Hell</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">callback-hell.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+step1(() => {
+    step2(() => {
+        step3(() => {
+            console.log("All steps completed");
+        });
+    });
+});
+</pre>
+    </div>
+
+    <p>
+    Deep nesting makes code hard to read and maintain.
+    </p>
+
+    <h3>2. Error Handling</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">callback-error.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function divide(a, b, callback) {
+    if (b === 0) {
+        callback(new Error("Cannot divide by zero"), null);
+    } else {
+        callback(null, a / b);
+    }
+}
+</pre>
+    </div>
+
+    <h2>Alternatives to Callbacks</h2>
+
+    <h3>1. Promises</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">promise-alt.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+step1()
+    .then(step2)
+    .then(step3)
+    .then(() => console.log("All steps completed"));
+</pre>
+    </div>
+
+    <h3>2. Async/Await</h3>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">async-await.js</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+async function processSteps() {
+    await step1();
+    await step2();
+    await step3();
+    console.log("All steps completed");
+}
+
+processSteps();
+</pre>
+    </div>
+
+    <h2>When to Use Callbacks</h2>
+
+    <ul>
+        <li>Handling asynchronous tasks</li>
+        <li>Event-driven programming</li>
+        <li>Higher-order functions</li>
+    </ul>
+
+    <h2>When to Avoid Callbacks</h2>
+
+    <ul>
+        <li>When code becomes deeply nested</li>
+        <li>When error handling is complex</li>
+        <li>Use Promises or Async/Await instead</li>
+    </ul>
+
+    <h2>Supported Browsers</h2>
+    <ul>
+        <li>Google Chrome</li>
+        <li>Edge</li>
+        <li>Firefox</li>
+        <li>Safari</li>
+        <li>Opera</li>
+    </ul>
+    </div>
+    <div id="promises" class="tab">
+        <h1 style="text-align: center;">JavaScript Promise</h1>
+
+<p><b>Last Updated :</b> 17 Jan, 2026</p>
+
+<p>
+JavaScript Promises make handling asynchronous operations like API calls, file loading, or time delays easier.
+A Promise is a placeholder for a value that will be available in the future.
+</p>
+
+<h2>Promise States</h2>
+<ul>
+    <li><b>Pending:</b> Initial state</li>
+    <li><b>Fulfilled:</b> Operation completed successfully</li>
+    <li><b>Rejected:</b> Operation failed</li>
+</ul>
+
+<h2>Basic Example</h2>
+
+<div class="console">
+    <div class="console-bar">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="file">promise-basic.js</span>
+        <button class="copyBtn">Copy</button>
+    </div>
+
+<pre>
+let checkEven = new Promise((resolve, reject) => {
+    let number = 4;
+    if (number % 2 === 0) resolve("The number is even!");
+    else reject("The number is odd!");
+});
+
+checkEven
+    .then((message) => console.log(message))
+    .catch((error) => console.error(error));
+</pre>
+</div>
+
+<h2>Syntax</h2>
+<p><b>new Promise((resolve, reject) => { ... })</b></p>
+
+<ul>
+    <li><b>resolve(value):</b> Called when operation is successful</li>
+    <li><b>reject(error):</b> Called when operation fails</li>
+</ul>
+
+<h2>Promise Methods</h2>
+
+<h3>1. Promise.all()</h3>
+<div class="console">
+<pre>
+Promise.all([
+    Promise.resolve("Task 1"),
+    Promise.resolve("Task 2"),
+    Promise.reject("Task 3 failed")
+])
+.then((res) => console.log(res))
+.catch((err) => console.error(err));
+</pre>
+</div>
+
+<h3>2. Promise.allSettled()</h3>
+<div class="console">
+<pre>
+Promise.allSettled([
+    Promise.resolve("Task 1"),
+    Promise.reject("Task 2"),
+    Promise.resolve("Task 3")
+])
+.then((res) => console.log(res));
+</pre>
+</div>
+
+<h3>3. Promise.race()</h3>
+<div class="console">
+<pre>
+Promise.race([
+    new Promise(res => setTimeout(() => res("Task 1"), 1000)),
+    new Promise(res => setTimeout(() => res("Task 2"), 500))
+])
+.then(result => console.log(result));
+</pre>
+</div>
+
+<h3>4. Promise.any()</h3>
+<div class="console">
+<pre>
+Promise.any([
+    Promise.reject("Fail"),
+    Promise.resolve("Success"),
+])
+.then(res => console.log(res))
+.catch(err => console.error(err));
+</pre>
+</div>
+
+<h3>5. Promise.resolve() & reject()</h3>
+<div class="console">
+<pre>
+Promise.resolve("Success")
+    .then(res => console.log(res));
+
+Promise.reject("Error")
+    .catch(err => console.error(err));
+</pre>
+</div>
+
+<h3>6. finally()</h3>
+<div class="console">
+<pre>
+Promise.resolve("Done")
+    .then(res => console.log(res))
+    .finally(() => console.log("Cleanup"));
+</pre>
+</div>
+
+<h2>Chaining Promises</h2>
+
+<div class="console">
+<pre>
+Promise.resolve(5)
+    .then(val => val * 2)
+    .then(val => val + 3)
+    .then(result => console.log(result));
+</pre>
+</div>
+
+<h2>Timeout Example using race()</h2>
+
+<div class="console">
+<pre>
+let fetchData = new Promise(res =>
+    setTimeout(() => res("Data loaded"), 3000));
+
+let timeout = new Promise((_, rej) =>
+    setTimeout(() => rej("Timeout!"), 2000));
+
+Promise.race([fetchData, timeout])
+    .then(res => console.log(res))
+    .catch(err => console.error(err));
+</pre>
+</div>
+
+<h2>Key Points</h2>
+<ul>
+    <li>A Promise handles asynchronous operations.</li>
+    <li>Improves readability over callbacks.</li>
+    <li>Supports chaining using <b>.then()</b>.</li>
+    <li>Error handling using <b>.catch()</b>.</li>
+    <li><b>.finally()</b> runs always.</li>
+</ul>
+
+<h2>Advantages</h2>
+<ul>
+    <li>Avoids callback hell</li>
+    <li>Better error handling</li>
+    <li>Cleaner and structured code</li>
+</ul>
+    </div>
+    <div id="event-loop" class="tab">  
+         <h1 style="text-align: center;">Event Loop in JavaScript</h1>
+
+<p><b>Last Updated :</b> 14 Mar, 2026</p>
+
+<p>
+The event loop is an important concept in JavaScript that enables asynchronous programming by handling tasks efficiently.
+Since JavaScript is single-threaded, it uses the event loop to manage multiple tasks without blocking the main thread.
+</p>
+
+<h2>Example</h2>
+
+<div class="console">
+    <div class="console-bar">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="file">event-loop.js</span>
+        <button class="copyBtn">Copy</button>
+    </div>
+
+<pre>
+console.log("Start");
+
+setTimeout(() => {
+    console.log("setTimeout Callback");
+}, 0);
+
+Promise.resolve().then(() => {
+    console.log("Promise Resolved");
+});
+
+console.log("End");
+</pre>
+</div>
+
+<h2>Explanation</h2>
+<ul>
+    <li><b>Start</b> executes first.</li>
+    <li><b>setTimeout</b> schedules callback but does not run immediately.</li>
+    <li><b>Promise</b> goes into microtask queue.</li>
+    <li><b>Microtasks run before callbacks</b>.</li>
+    <li>Output order: Start → End → Promise Resolved → setTimeout Callback</li>
+</ul>
+
+<h2>How Event Loop Works</h2>
+<p>
+JavaScript executes code synchronously, but handles asynchronous tasks using the event loop.
+The event loop continuously checks the call stack and queues to execute tasks.
+</p>
+
+<h2>Core Components</h2>
+<ul>
+    <li><b>Call Stack:</b> Executes functions (LIFO order)</li>
+    <li><b>Web APIs:</b> Handles async operations (setTimeout, fetch, DOM events)</li>
+    <li><b>Callback Queue:</b> Stores completed async callbacks</li>
+    <li><b>Microtask Queue:</b> Stores promises (higher priority)</li>
+    <li><b>Event Loop:</b> Moves tasks to stack when it's empty</li>
+</ul>
+
+<h2>Phases of Event Loop</h2>
+<ul>
+    <li><b>Timers Phase:</b> Executes setTimeout/setInterval</li>
+    <li><b>I/O Callbacks:</b> Handles file/network operations</li>
+    <li><b>Poll Phase:</b> Executes I/O callbacks</li>
+    <li><b>Check Phase:</b> Executes setImmediate()</li>
+    <li><b>Close Phase:</b> Handles close events</li>
+    <li><b>Microtasks:</b> Run after each phase</li>
+</ul>
+
+<h2>Common Issues</h2>
+
+<h3>1. Blocking the Main Thread</h3>
+<div class="console">
+<pre>
+while(true) {
+    console.log("Blocking...");
+}
+</pre>
+</div>
+
+<p>This blocks the event loop and freezes the browser.</p>
+
+<h3>2. Delayed setTimeout</h3>
+<div class="console">
+<pre>
+console.log("Start");
+
+setTimeout(() => console.log("Inside setTimeout"), 1000);
+
+for (let i = 0; i < 1e9; i++) {}
+
+console.log("End");
+</pre>
+</div>
+
+<p>Heavy computation delays execution of setTimeout.</p>
+
+<h3>3. Microtask Priority</h3>
+<div class="console">
+<pre>
+setTimeout(() => console.log("setTimeout"), 0);
+
+Promise.resolve().then(() => console.log("Promise"));
+
+console.log("End");
+</pre>
+</div>
+
+<p>Promise executes before setTimeout due to higher priority.</p>
+
+<h3>4. Callback Hell</h3>
+<div class="console">
+<pre>
+setTimeout(() => {
+    console.log("Step 1");
+    setTimeout(() => {
+        console.log("Step 2");
+        setTimeout(() => {
+            console.log("Step 3");
+        }, 1000);
+    }, 1000);
+}, 1000);
+</pre>
+</div>
+
+<p>Nested callbacks make code hard to read and maintain.</p>
+
+<h2>Best Practices</h2>
+<ul>
+    <li>Avoid blocking the main thread</li>
+    <li>Use async operations (Promises, async/await)</li>
+    <li>Optimize heavy tasks using workers</li>
+    <li>Use microtasks carefully</li>
+    <li>Use developer tools for debugging</li>
+</ul>
+
+<h2>Key Points</h2>
+<ul>
+    <li>JavaScript is single-threaded</li>
+    <li>Event loop manages async execution</li>
+    <li>Microtasks have higher priority than callbacks</li>
+    <li>Non-blocking execution improves performance</li>
+</ul>
+    </div>
+    <div id="async-await" class="tab">
+         <h1 style="text-align: center;">Async and Await in JavaScript</h1>
+
+<p><b>Last Updated :</b> 19 Jan, 2026</p>
+
+<p>
+Async/Await in JavaScript allows you to write asynchronous code in a clean, synchronous-like manner.
+It improves readability and makes handling Promises easier.
+</p>
+
+<h2>Key Features</h2>
+<ul>
+    <li><b>async</b> functions always return a Promise</li>
+    <li><b>await</b> pauses execution until Promise resolves</li>
+    <li>Improves readability over .then() chaining</li>
+    <li>Supports error handling using <b>try...catch</b></li>
+</ul>
+
+<h2>Example</h2>
+
+<div class="console">
+    <div class="console-bar">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="file">async-await.js</span>
+        <button class="copyBtn">Copy</button>
+    </div>
+
+<pre>
+async function fetchData() {
+  try {
+    const response = await Promise.resolve({
+      json: async () => ({
+        userId: 1,
+        id: 1,
+        title: "Sample Post",
+        body: "This is mock data"
+      })
+    });
+
+    const data = await response.json();
+    console.log(data);
+  } catch (error) {
+    console.error("Error:", error);
+  }
+}
+
+fetchData();
+</pre>
+</div>
+
+<h2>Syntax</h2>
+
+<div class="console">
+<pre>
+async function functionName() {
+  try {
+    const result = await someAsyncFunction();
+    console.log(result);
+  } catch (error) {
+    console.error(error);
+  }
+}
+</pre>
+</div>
+
+<h2>Async Function</h2>
+<ul>
+    <li>Returns a Promise automatically</li>
+    <li>Non-promise values are wrapped in Promise.resolve()</li>
+    <li>Does not block execution</li>
+</ul>
+
+<div class="console">
+<pre>
+async function myFunction() {
+  return "Hello";
+}
+
+myFunction().then(data => console.log(data));
+</pre>
+</div>
+
+<h2>Arrow Async Function</h2>
+
+<div class="console">
+<pre>
+const getData = async () => {
+    let data = "Hello World";
+    return data;
+};
+
+getData().then(data => console.log(data));
+</pre>
+</div>
+
+<h2>Await Keyword</h2>
+<ul>
+    <li>Waits for Promise to resolve</li>
+    <li>Used only inside async functions</li>
+    <li>Makes code look synchronous</li>
+</ul>
+
+<div class="console">
+<pre>
+const getData = async () => {
+    let y = await "Hello World";
+    console.log(y);
+};
+
+console.log(1);
+getData();
+console.log(2);
+</pre>
+</div>
+
+<h2>Error Handling</h2>
+
+<div class="console">
+<pre>
+async function fetchData() {
+  try {
+    let response = await fetch('https://api.example.com/data');
+    let data = await response.json();
+    console.log(data);
+  } catch (error) {
+    console.error('Error fetching data:', error);
+  }
+}
+</pre>
+</div>
+
+<h2>Explanation</h2>
+<ul>
+    <li><b>async</b> makes function return a Promise</li>
+    <li><b>await</b> pauses execution until result is ready</li>
+    <li><b>try...catch</b> handles errors cleanly</li>
+</ul>
+
+<h2>Key Points</h2>
+<ul>
+    <li>Cleaner alternative to Promises</li>
+    <li>Improves readability</li>
+    <li>Better error handling</li>
+    <li>Used in API calls and async operations</li>
+</ul>
+    </div>
+
+    <div id="error-and-exception-handling" class="tab">  
+        <h1 style="text-align: center;">JavaScript Error and Exception Handling</h1>
+
+<p><b>Last Updated :</b> 28 Mar, 2026</p>
+
+<p>
+JavaScript error and exception handling helps developers control what happens when something goes wrong during program execution.
+It ensures smooth execution and better debugging.
+</p>
+
+<h2>Key Features</h2>
+<ul>
+    <li><b>try...catch</b> handles runtime errors</li>
+    <li><b>throw</b> creates custom errors</li>
+    <li><b>finally</b> runs code always</li>
+</ul>
+
+<h2>Types of Errors</h2>
+
+<h3>1. Syntax Error</h3>
+<div class="console">
+<pre>
+console.log("Hello World"
+// Missing closing parenthesis
+</pre>
+</div>
+
+<h3>2. Reference Error</h3>
+<div class="console">
+<pre>
+console.log(x); // x is not defined
+</pre>
+</div>
+
+<h3>3. Type Error</h3>
+<div class="console">
+<pre>
+let num = 5;
+num.toUpperCase(); // Not a function
+</pre>
+</div>
+
+<h3>4. Range Error</h3>
+<div class="console">
+<pre>
+let arr = Array(-1); // Invalid length
+</pre>
+</div>
+
+<h3>5. Custom Error</h3>
+<div class="console">
+<pre>
+throw new Error("Custom error occurred");
+</pre>
+</div>
+
+<h2>Exception Handling (try...catch)</h2>
+
+<div class="console">
+    <div class="console-bar">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="file">error-handling.js</span>
+        <button class="copyBtn">Copy</button>
+    </div>
+
+<pre>
+try {
+    let res = 10 / 0;
+    if (!isFinite(res)) {
+        throw new Error("Cannot divide by zero");
+    }
+    console.log(res);
+} catch (error) {
+    console.error("Error:", error.message);
+} finally {
+    console.log("Execution completed");
+}
+</pre>
+</div>
+
+<h2>Throwing Custom Errors</h2>
+
+<div class="console">
+<pre>
+function check(age) {
+    if (age < 18) {
+        throw new Error("Age must be 18 or above");
+    }
+    console.log("Access granted");
+}
+
+try {
+    check(16);
+} catch (error) {
+    console.error(error.message);
+}
+</pre>
+</div>
+
+<h2>Using Finally</h2>
+
+<div class="console">
+<pre>
+try {
+    console.log("Trying...");
+    throw new Error("An error occurred");
+} catch (error) {
+    console.error(error.message);
+} finally {
+    console.log("Cleaning up...");
+}
+</pre>
+</div>
+
+<h2>Async Error Handling</h2>
+
+<div class="console">
+<pre>
+async function fetchData() {
+    try {
+        let res = await fetch("https://api.example.com/data");
+        let data = await res.json();
+        console.log(data);
+    } catch (error) {
+        console.error("Error fetching data:", error.message);
+    }
+}
+fetchData();
+</pre>
+</div>
+
+<h2>Explanation</h2>
+<ul>
+    <li><b>try:</b> Contains risky code</li>
+    <li><b>catch:</b> Handles errors</li>
+    <li><b>finally:</b> Always runs</li>
+</ul>
+
+<h2>Benefits</h2>
+<ul>
+    <li>Prevents app crashes</li>
+    <li>Improves debugging</li>
+    <li>Ensures smooth execution</li>
+</ul>
+
+<h2>Best Practices</h2>
+<ul>
+    <li>Handle specific errors</li>
+    <li>Always log errors</li>
+    <li>Use meaningful custom messages</li>
+    <li>Use finally for cleanup</li>
+</ul>
+  
+    </div>
+
+    <div id="error-throw-try-catch" class="tab">
+         <h1 style="text-align: center;">JavaScript Errors, Throw & Try...Catch</h1>
+
+    <p><b>Last Updated :</b> 28 Mar, 2026</p>
+
+    <p>
+        JavaScript uses <b>throw</b> to create custom errors and <b>try...catch</b> to handle them, preventing program crashes.
+        The <b>finally</b> block ensures execution of cleanup code regardless of success or failure.
+    </p>
+
+    <h2>Key Concepts</h2>
+    <ul>
+        <li><b>throw:</b> Creates custom errors and stops execution.</li>
+        <li><b>try...catch:</b> Handles errors safely.</li>
+        <li><b>finally:</b> Executes code after try/catch.</li>
+        <li><b>Custom Errors:</b> Can be created using Error class.</li>
+    </ul>
+
+    <h2>Example: Basic try...catch</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">try-catch.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+try {
+    dadalert("Welcome Fellow Geek!");
+}
+catch (err) {
+    console.log(err);
+}
+</pre>
+    </div>
+
+    <p>
+        Here, <b>dadalert</b> is not defined, so an error is caught and logged.
+    </p>
+
+    <h2>Syntax</h2>
+
+<pre>
+try {
+    // Code that may cause error
+}
+catch(err) {
+    // Handle error
+}
+</pre>
+
+    <h2>Using throw Statement</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">throw.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+try {
+    throw new Error("Yeah... Sorry");
+}
+catch (e) {
+    console.log(e);
+}
+</pre>
+    </div>
+
+    <p>
+        The <b>throw</b> statement creates a custom error and passes it to the catch block.
+    </p>
+
+    <h2>The finally Block</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">finally.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+try {
+    console.log('try');
+} catch (e) {
+    console.log('catch');
+} finally {
+    console.log('finally');
+}
+</pre>
+    </div>
+
+    <p>
+        The <b>finally</b> block always runs whether an error occurs or not.
+    </p>
+
+    <h2>Custom Error Example</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">custom-error.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function validateInput(input) {
+    if (input &lt; 0) {
+        throw new Error("Input must be a positive number");
+    }
+    return "Valid input";
+}
+</pre>
+    </div>
+
+    <h2>Key Points</h2>
+    <ul>
+        <li>Helps prevent application crashes.</li>
+        <li>Improves debugging with meaningful error messages.</li>
+        <li>finally ensures cleanup code always runs.</li>
+        <li>Custom errors provide better control over error handling.</li>
+    </ul>
+
+    <h2>Supported Browsers</h2>
+    <ul>
+        <li>Google Chrome</li>
+        <li>Edge</li>
+        <li>Firefox</li>
+        <li>Safari</li>
+        <li>Opera</li>
+    </ul>
+    </div>
+    <div id="custom-errors" class="tab">
+         <h1 style="text-align: center;">How to Create Custom Errors in JavaScript</h1>
+
+    <p><b>Last Updated :</b> 22 Aug, 2022</p>
+
+    <p>
+        Custom errors in JavaScript allow developers to define their own error types for better control and clarity.
+        JavaScript already provides built-in errors like <b>TypeError</b>, <b>RangeError</b>, etc., but you can create your own using inheritance.
+    </p>
+
+    <h2>Understanding Error Class</h2>
+
+    <p>
+        All built-in errors inherit from the main <b>Error</b> class.
+    </p>
+
+<pre>
+new Error(msg, filename, lineno);
+</pre>
+
+    <ul>
+        <li><b>msg:</b> Error message</li>
+        <li><b>filename:</b> File name where error occurs</li>
+        <li><b>lineno:</b> Line number of error</li>
+    </ul>
+
+    <p>
+        The Error object includes properties like <b>name</b>, <b>message</b> and methods like <b>toString()</b>.
+    </p>
+
+    <h2>Ways to Create Custom Errors</h2>
+
+    <ul>
+        <li>Using <b>Class (extends Error)</b></li>
+        <li>Using <b>Function Constructor</b></li>
+    </ul>
+
+    <h2>1. Using Class (extends Error)</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">custom-error-class.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+class CheckCondition extends Error {
+    constructor(msg) {
+        super(msg);
+    }
+}
+
+try {
+    if (10 != 20)
+        throw new CheckCondition("10 is not equal to 20");
+}
+catch (err) {
+    console.error(err);
+}
+</pre>
+    </div>
+
+    <p>
+        Here, we created a custom error class by extending the built-in Error class.
+    </p>
+
+    <h2>2. Using Function Constructor</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">custom-error-function.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+function CheckCondition(msg = "") {
+    this.msg = msg;
+    this.name = "CheckCondition";
+}
+CheckCondition.prototype = Error.prototype;
+
+try {
+    if (10 != 20)
+        throw new CheckCondition("10 is not equal to 20");
+}
+catch (err) {
+    console.error(err);
+}
+</pre>
+    </div>
+
+    <p>
+        This method uses a function constructor and manually links it to the Error prototype.
+    </p>
+
+    <h2>Key Points</h2>
+
+    <ul>
+        <li>Custom errors improve debugging and readability.</li>
+        <li>Use <b>extends Error</b> (modern and recommended approach).</li>
+        <li>Function constructor method is older and less preferred.</li>
+        <li>Helps create application-specific error handling.</li>
+    </ul>
+
+    <h2>Supported Browsers</h2>
+
+    <ul>
+        <li>Google Chrome</li>
+        <li>Edge</li>
+        <li>Firefox</li>
+        <li>Safari</li>
+        <li>Opera</li>
+    </ul>
+    </div>
+
+    <div id="classes-and-objects" class="tab">  
+        <h1 style="text-align: center;">Classes and Objects in JavaScript</h1>
+
+    <p><b>Last Updated :</b> 13 Feb, 2026</p>
+
+    <p>
+        In JavaScript, classes and objects are core concepts of Object-Oriented Programming (OOP).
+        A <b>class</b> acts as a blueprint, while an <b>object</b> is an instance of that class representing real-world entities.
+    </p>
+
+    <h2>JavaScript Classes</h2>
+
+    <p>
+        A class is a template used to create objects with similar properties and methods.
+    </p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">class-basic.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+class Dog {
+    static sound = "bark";
+
+    constructor(name) {
+        this.name = name;
+    }
+}
+</pre>
+    </div>
+
+    <ul>
+        <li><b>static sound:</b> Class property shared by all objects.</li>
+        <li><b>this.name:</b> Instance property unique to each object.</li>
+    </ul>
+
+    <h2>Class Methods</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">class-method.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+class Dog {
+    constructor(name, breed) {
+        this.name = name;
+        this.breed = breed;
+    }
+
+    bark() {
+        console.log(`${this.name} says woof!`);
+    }
+}
+
+const myDog = new Dog("Rayne", "Husky");
+myDog.bark();
+</pre>
+    </div>
+
+    <h2>Getters and Setters</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">getter-setter.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+class Dog {
+  constructor(name) {
+    this.name = name;
+  }
+
+  get dogName() {
+    return this.name;
+  }
+
+  set dogName(newName) {
+    this.name = newName;
+  }
+
+  bark() {
+    console.log(`${this.name} says woof!`);
+  }
+}
+
+let myDog = new Dog('Rayne');
+console.log(myDog.name);
+
+myDog.dogName = 'Buddy';
+console.log(myDog.name);
+
+myDog.bark();
+</pre>
+    </div>
+
+    <h2>Creating Objects</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">object-create.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+class Dog {
+    static sound = "bark";
+
+    constructor(name) {
+        this.name = name;
+    }
+}
+
+let dog1 = new Dog("Rayne");
+let dog2 = new Dog("Buddy");
+
+console.log(dog1.name);
+console.log(dog2.name);
+console.log(Dog.sound);
+</pre>
+    </div>
+
+    <h2>Accessing Object Properties</h2>
+
+<pre>
+// Dot notation
+object_name.key
+
+// Bracket notation
+object_name["key"]
+</pre>
+
+    <h2>Nested Objects Example</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">nested-object.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const dog = {
+    name: "Rayne",
+    breed: "Husky",
+    details: {
+        height: "18 inches",
+        weight: "30 pounds"
+    }
+};
+</pre>
+    </div>
+
+    <h2>Object Methods & Access</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">object-methods.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const Dog = {
+    breed: 'Husky',
+    color: 'Gray & White',
+    details: {
+        height: '18 inches',
+        weight: '30 pounds'
+    }
+};
+
+console.log(Dog.breed);
+console.log(Dog.details.height);
+console.log(Dog["color"]);
+console.log(Dog.details["weight"]);
+</pre>
+    </div>
+
+    <h2>Key Points</h2>
+    <ul>
+        <li>Classes act as blueprints for objects.</li>
+        <li>Objects are instances of classes.</li>
+        <li>Use <b>constructor</b> to initialize properties.</li>
+        <li>Static properties belong to the class, not objects.</li>
+        <li>Getters and setters control property access.</li>
+        <li>Objects can contain nested objects and methods.</li>
+    </ul>
+
+    <h2>Supported Browsers</h2>
+    <ul>
+        <li>Google Chrome</li>
+        <li>Edge</li>
+        <li>Firefox</li>
+        <li>Safari</li>
+        <li>Opera</li>
+    </ul>
+
+    </div>
+    <div id="oop" class="tab">
+         <h1 style="text-align: center;">Object Oriented Programming in JavaScript</h1>
+
+    <p><b>Last Updated :</b> 24 Mar, 2026</p>
+
+    <p>
+        Object-Oriented Programming (OOP) in JavaScript is a programming paradigm based on objects 
+        that contain data (properties) and behavior (methods). It helps organize code in a reusable and modular way.
+    </p>
+
+    <ul>
+        <li>Uses objects and classes to structure code logically.</li>
+        <li>Supports encapsulation, inheritance, and polymorphism.</li>
+        <li>Improves code reusability and maintainability.</li>
+    </ul>
+
+    <h2>Need of OOP</h2>
+
+    <p>Before OOP, large projects faced many issues:</p>
+
+    <ul>
+        <li>Code changes in one module break other modules.</li>
+        <li>Too many parameters in functions.</li>
+        <li>Difficult teamwork and maintenance.</li>
+        <li>Low reusability and poor scalability.</li>
+    </ul>
+
+    <p>
+        OOP solves these problems by combining data and functions into objects.
+    </p>
+
+    <h2>Core Features of OOP</h2>
+
+    <ul>
+        <li><b>Encapsulation:</b> Protects data and groups it with methods.</li>
+        <li><b>Inheritance:</b> Enables code reuse.</li>
+        <li><b>Polymorphism:</b> Allows different behaviors for same method.</li>
+    </ul>
+
+    <h2>Objects</h2>
+
+    <p>
+        An object is a collection of properties (data) and methods (functions).
+    </p>
+
+    <ul>
+        <li>Properties store values.</li>
+        <li>Methods define actions.</li>
+        <li>Helps group related data together.</li>
+    </ul>
+
+    <h2>Classes</h2>
+
+    <p>
+        A class is a blueprint for creating objects. Objects are created using the <b>new</b> keyword.
+    </p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">class-oop.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+class Car {
+  constructor(brand, model) {
+    this.brand = brand;
+    this.model = model;
+  }
+
+  showDetails() {
+    console.log(`This car is a ${this.brand} ${this.model}.`);
+  }
+}
+
+const car1 = new Car("Toyota", "Corolla");
+const car2 = new Car("Honda", "Civic");
+
+car1.showDetails();
+car2.showDetails();
+</pre>
+    </div>
+
+    <h2>Abstraction</h2>
+
+    <p>
+        Abstraction means showing only essential details and hiding internal logic.
+    </p>
+
+    <h2>Encapsulation</h2>
+
+    <p>
+        Encapsulation means binding data and methods together into a single unit (class).
+    </p>
+
+    <h2>Inheritance</h2>
+
+    <p>
+        Inheritance allows one class to inherit properties and methods from another class.
+    </p>
+
+    <ul>
+        <li><b>Superclass:</b> Parent class</li>
+        <li><b>Subclass:</b> Child class</li>
+    </ul>
+
+    <h2>Polymorphism</h2>
+
+    <p>
+        Polymorphism means one entity can behave differently in different situations.
+    </p>
+
+    <h2>Key Points</h2>
+
+    <ul>
+        <li>OOP improves code structure and readability.</li>
+        <li>Encapsulation protects data.</li>
+        <li>Inheritance promotes reusability.</li>
+        <li>Polymorphism allows flexibility.</li>
+        <li>Abstraction hides complexity.</li>
+    </ul>
+
+    <h2>Supported Browsers</h2>
+
+    <ul>
+        <li>Google Chrome</li>
+        <li>Edge</li>
+        <li>Firefox</li>
+        <li>Safari</li>
+        <li>Opera</li>
+    </ul>
+    </div>
+
+    <div id="access-modifiers" class="tab"> 
+         <h1 style="text-align: center;">Access Modifiers in JavaScript</h1>
+
+    <p><b>Last Updated :</b> 16 Jun, 2025</p>
+
+    <p>
+        Access modifiers in JavaScript control the visibility and accessibility of class members. 
+        With ES6 classes, JavaScript supports basic access control mechanisms to implement OOP concepts.
+    </p>
+
+    <h2>Purpose of Access Modifiers</h2>
+    <ul>
+        <li>Control access to class properties and methods.</li>
+        <li>Ensure data security and integrity.</li>
+        <li>Improve code readability and maintainability.</li>
+        <li>Reduce unexpected side effects in large projects.</li>
+    </ul>
+
+    <h2>Types of Access Modifiers</h2>
+    <ul>
+        <li><b>Public</b> (default)</li>
+        <li><b>Private</b></li>
+        <li><b>Protected</b> (simulated)</li>
+    </ul>
+
+    <h2>1. Public Access Modifier</h2>
+    <p>
+        Public members can be accessed from anywhere. This is the default behavior in JavaScript.
+    </p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">public-example.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;script&gt;
+class Person {
+    constructor(name) {
+        this.name = name; // Public
+    }
+
+    introduce() {
+        console.log("Hello, my name is " + this.name);
+    }
+}
+
+const person = new Person("Alice");
+person.introduce();
+console.log(person.name);
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>2. Private Access Modifier</h2>
+    <p>
+        Private members are accessible only inside the class. They are defined using the <b>#</b> symbol.
+    </p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">private-example.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;script&gt;
+class Person {
+    #name;
+
+    constructor(name) {
+        this.#name = name;
+    }
+
+    introduce() {
+        console.log("Hello, my name is " + this.#name);
+    }
+}
+
+const person = new Person("Bob");
+person.introduce();
+
+// console.log(person.#name); // Error
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>3. Protected Access Modifier (Simulated)</h2>
+    <p>
+        JavaScript does not have a true protected keyword, but we simulate it using naming conventions (like _property).
+    </p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">protected-example.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;script&gt;
+class Vehicle {
+    constructor(speed) {
+        this._speed = speed; // Protected (by convention)
+    }
+}
+
+class Car extends Vehicle {
+    getSpeed() {
+        return this._speed;
+    }
+}
+
+const car = new Car(60);
+console.log(car.getSpeed());
+console.log(car._speed); // Still accessible
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>Key Points</h2>
+    <ul>
+        <li>Public is default in JavaScript.</li>
+        <li>Private uses <b>#</b> and is strictly enforced.</li>
+        <li>Protected is only simulated using naming conventions.</li>
+        <li>Helps in encapsulation and secure code design.</li>
+    </ul>
+
+    <h2>Conclusion</h2>
+    <p>
+        Access modifiers help structure your JavaScript code better by controlling visibility. 
+        They are essential for writing clean, maintainable, and secure applications.
+    </p>   
+    </div>
+
+    <div id="dom" class="tab">
+         <h1 style="text-align: center;">HTML DOM (Document Object Model)</h1>
+
+    <p><b>Last Updated :</b> 5 Feb, 2026</p>
+
+    <p>
+        The HTML DOM (Document Object Model) is a structured representation of a web page that allows developers 
+        to access, modify, and control its content using JavaScript. It enables dynamic features like real-time updates, 
+        form validation, and interactive UI.
+    </p>
+
+    <h2>DOM Structure</h2>
+    <p>
+        The DOM represents a webpage as a tree structure where:
+    </p>
+    <ul>
+        <li>The <b>document</b> is the root.</li>
+        <li><b>&lt;html&gt;</b>, <b>&lt;head&gt;</b>, and <b>&lt;body&gt;</b> are branches.</li>
+        <li>Elements like <b>&lt;h1&gt;</b>, <b>&lt;p&gt;</b>, <b>&lt;ul&gt;</b> are child nodes.</li>
+    </ul>
+
+    <h2>Why DOM is Important</h2>
+    <ul>
+        <li>Dynamic content updates without page reload.</li>
+        <li>Handles user interactions (clicks, forms).</li>
+        <li>Allows adding/removing elements in real-time.</li>
+        <li>Ensures cross-browser compatibility.</li>
+    </ul>
+
+    <h2>Working of DOM</h2>
+    <ul>
+        <li>Access elements (e.g., get an &lt;h1&gt;).</li>
+        <li>Modify content (change text or styles).</li>
+        <li>Handle events (click, input).</li>
+        <li>Create or delete elements dynamically.</li>
+    </ul>
+
+    <h2>Types of DOM</h2>
+    <ul>
+        <li><b>Core DOM:</b> Standard model for all documents.</li>
+        <li><b>XML DOM:</b> Used for XML documents.</li>
+        <li><b>HTML DOM:</b> Used for HTML documents.</li>
+    </ul>
+
+    <h2>Key Properties of DOM</h2>
+    <ul>
+        <li>Node-Based structure.</li>
+        <li>Hierarchical (tree structure).</li>
+        <li>Live updates (changes reflect instantly).</li>
+        <li>Platform-independent.</li>
+    </ul>
+
+    <h2>The Document Object</h2>
+    <p>
+        The <b>document</b> represents the entire webpage and acts as the entry point to access all elements.
+    </p>
+
+    <h2>Window Object (BOM)</h2>
+    <p>
+        The <b>window</b> object represents the browser. All global variables and functions belong to it.
+    </p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">window-example.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+window.document.getElementById("header");
+</pre>
+    </div>
+
+    <h2>Accessing DOM Elements</h2>
+    <ul>
+        <li><b>By ID:</b> document.getElementById("id")</li>
+        <li><b>By Class:</b> document.getElementsByClassName("class")</li>
+        <li><b>By Selector:</b> document.querySelector()</li>
+    </ul>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">dom-access.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const paragraphs = document.getElementsByTagName("p");
+console.log(paragraphs[0]);
+</pre>
+    </div>
+
+    <h2>Common DOM Methods</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Method</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>getElementById()</td>
+            <td>Select element by ID</td>
+        </tr>
+        <tr>
+            <td>querySelector()</td>
+            <td>Select first matching element</td>
+        </tr>
+        <tr>
+            <td>createElement()</td>
+            <td>Create new element</td>
+        </tr>
+        <tr>
+            <td>appendChild()</td>
+            <td>Add element to DOM</td>
+        </tr>
+        <tr>
+            <td>remove()</td>
+            <td>Remove element</td>
+        </tr>
+        <tr>
+            <td>addEventListener()</td>
+            <td>Add event listener</td>
+        </tr>
+    </table>
+
+    <h2>Example: Accessing Element by ID</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">getElementById.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;script&gt;
+const element = document.getElementById("intro");
+document.getElementById("demo").innerHTML =
+    "Intro: " + element.innerHTML;
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>Example: DOM Manipulation (Addition App)</h2>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">dom-app.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;script&gt;
+function getAdd() {
+    const num1 = Number(document.getElementById("val1").value);
+    const num2 = Number(document.getElementById("val2").value);
+
+    const add = num1 + num2;
+
+    document.getElementById("result").innerHTML = "Addition: " + add;
+    document.getElementById("result").style.color = "red";
+}
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>DOM Data Types</h2>
+    <ul>
+        <li><b>Document:</b> Whole webpage</li>
+        <li><b>Node:</b> Any part of page</li>
+        <li><b>Element:</b> HTML tag</li>
+        <li><b>NodeList:</b> List of elements</li>
+    </ul>
+
+    <h2>Misunderstandings About DOM</h2>
+    <ul>
+        <li>Not binary code representation.</li>
+        <li>Not limited to XML or HTML only.</li>
+        <li>Not just a data structure, but an interface.</li>
+    </ul>
+
+    <h2>Conclusion</h2>
+    <p>
+        The DOM is a powerful bridge between HTML and JavaScript, enabling dynamic and interactive web applications. 
+        Understanding DOM is essential for modern web development.
+    </p>
+    </div>
+
+    <div id="dom-elements" class="tab">
+         <h1 style="text-align: center;">How to Select DOM Elements in JavaScript?</h1>
+
+    <p><b>Last Updated :</b> 27 Jul, 2025</p>
+
+    <p>
+        Selecting DOM elements is a fundamental concept in JavaScript that allows developers 
+        to interact with and manipulate webpage elements dynamically. It is essential for 
+        updating content, handling events, and styling elements.
+    </p>
+
+    <h2>Methods to Select DOM Elements</h2>
+    <ul>
+        <li>getElementById</li>
+        <li>getElementsByClassName</li>
+        <li>getElementsByTagName</li>
+        <li>querySelector</li>
+        <li>querySelectorAll</li>
+    </ul>
+
+    <h2>1. Using getElementById</h2>
+    <p>Selects a single element using its unique ID.</p>
+
+    <p><b>Syntax:</b> document.getElementById('id')</p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">getElementById.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;h1 id="gfg"&gt;GeeksForGeeks&lt;/h1&gt;
+
+&lt;script&gt;
+const element = document.getElementById('gfg');
+element.style.color = "green";
+element.style.textAlign = "center";
+element.style.fontSize = "30px";
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>2. Using getElementsByClassName</h2>
+    <p>Selects multiple elements based on class name.</p>
+
+    <p><b>Syntax:</b> document.getElementsByClassName('class')</p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">getElementsByClassName.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;h1 class="selector"&gt;GeeksForGeeks&lt;/h1&gt;
+&lt;h2 class="selector"&gt;DOM Selector&lt;/h2&gt;
+
+&lt;script&gt;
+const elements = document.getElementsByClassName('selector');
+elements[0].style.color = "green";
+elements[1].style.color = "red";
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>3. Using getElementsByTagName</h2>
+    <p>Selects elements by their tag name.</p>
+
+    <p><b>Syntax:</b> document.getElementsByTagName('tag')</p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">getElementsByTagName.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;p&gt;First Paragraph&lt;/p&gt;
+&lt;p&gt;Second Paragraph&lt;/p&gt;
+
+&lt;script&gt;
+const paragraphs = document.getElementsByTagName('p');
+paragraphs[0].style.color = "green";
+paragraphs[1].style.color = "blue";
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>4. Using querySelector</h2>
+    <p>Selects the first matching element using a CSS selector.</p>
+
+    <p><b>Syntax:</b> document.querySelector('selector')</p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">querySelector.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;div class="gfg"&gt;GeeksForGeeks&lt;/div&gt;
+
+&lt;script&gt;
+const element = document.querySelector('.gfg');
+element.style.color = "green";
+element.style.textAlign = "center";
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>5. Using querySelectorAll</h2>
+    <p>Selects all matching elements and returns a NodeList.</p>
+
+    <p><b>Syntax:</b> document.querySelectorAll('selector')</p>
+
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">querySelectorAll.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;h1 class="selector"&gt;Heading&lt;/h1&gt;
+&lt;p class="selector"&gt;Paragraph&lt;/p&gt;
+
+&lt;script&gt;
+const elements = document.querySelectorAll('.selector');
+elements[0].style.color = "green";
+elements[1].style.color = "red";
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>Key Points</h2>
+    <ul>
+        <li>getElementById returns a single element.</li>
+        <li>getElementsByClassName and getElementsByTagName return collections.</li>
+        <li>querySelector returns the first match.</li>
+        <li>querySelectorAll returns all matches (NodeList).</li>
+    </ul>
+
+    <h2>Conclusion</h2>
+    <p>
+        DOM selection methods are essential for interacting with web pages. 
+        Choosing the right method depends on whether you need a single element or multiple elements.
+    </p>
+    </div>
+    <div id="custom-events" class="tab">  
+         <h1 style="text-align: center;">JavaScript Custom Events</h1>
+
+<p><b>Last Updated :</b> 23 Jul, 2025</p>
+
+<p>
+Custom events are events created by developers to perform specific actions. 
+They allow different parts of an application to communicate without being tightly connected.
+These events can be linked to elements or objects, and when triggered, they run certain tasks.
+</p>
+
+<h2>How to Create and Trigger Custom Events?</h2>
+
+<p>To create and trigger a custom event in JavaScript, follow these steps:</p>
+
+<ul>
+    <li><b>Create an Event:</b> Use the Event constructor.</li>
+    <li><b>Add Event Listener:</b> Listen for the custom event.</li>
+    <li><b>Dispatch Event:</b> Trigger the event using dispatchEvent().</li>
+</ul>
+
+<h2>Syntax</h2>
+
+<!-- CONSOLE -->
+<div class="console">
+    <div class="console-bar">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="file">custom-event.js</span>
+        <button class="copyBtn">Copy</button>
+    </div>
+
+<pre>
+const eventName = new Event('eventName');
+
+const eventWithData = new CustomEvent('eventWithData', {
+    detail: {
+        key: 'value'
+    }
+});
+</pre>
+</div>
+
+<h2>Example 1: Basic Custom Event</h2>
+
+<!-- CONSOLE -->
+<div class="console">
+    <div class="console-bar">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="file">custom-event-basic.html</span>
+        <button class="copyBtn">Copy</button>
+    </div>
+
+<pre>
+&lt;button id="startButton"&gt;Start Process&lt;/button&gt;
+
+&lt;script&gt;
+const event = new Event("startProcess");
+
+document.addEventListener("startProcess", () =&gt; {
+    console.log("Process Started!");
+    alert("Process Started!");
+});
+
+document.getElementById("startButton").addEventListener("click", () =&gt; {
+    document.dispatchEvent(event);
+});
+&lt;/script&gt;
+</pre>
+</div>
+
+<p>
+In this example:
+</p>
+<ul>
+    <li>A button is displayed on the screen.</li>
+    <li>A custom event <b>startProcess</b> is created.</li>
+    <li>Clicking the button triggers the custom event.</li>
+    <li>The event shows an alert and logs a message.</li>
+</ul>
+
+<h2>Example 2: Condition-based Event</h2>
+
+<!-- CONSOLE -->
+<div class="console">
+    <div class="console-bar">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="file">custom-event-condition.html</span>
+        <button class="copyBtn">Copy</button>
+    </div>
+
+<pre>
+&lt;button id="clickButton"&gt;Click Me&lt;/button&gt;
+
+&lt;script&gt;
+const customEvent = new Event('customEventTriggered');
+
+document.addEventListener('customEventTriggered', () =&gt; {
+    alert('Custom event triggered after 5 clicks!');
+    console.log('Event triggered after 5 clicks!');
+});
+
+let clickCount = 0;
+
+const button = document.getElementById('clickButton');
+
+button.addEventListener('click', () =&gt; {
+    clickCount++;
+
+    if (clickCount === 5) {
+        document.dispatchEvent(customEvent);
+        clickCount = 0;
+    }
+
+    console.log(`Button clicked ${clickCount} times`);
+});
+&lt;/script&gt;
+</pre>
+</div>
+
+<p>
+In this example:
+</p>
+<ul>
+    <li>A button is placed on the screen.</li>
+    <li>Each click increases a counter.</li>
+    <li>After 5 clicks, the custom event is triggered.</li>
+    <li>The counter resets after triggering the event.</li>
+</ul>
+
+<h2>Why Use Custom Events?</h2>
+<ul>
+    <li>Modularity: Keeps code separate and organized.</li>
+    <li>Flexibility: Define your own events.</li>
+    <li>Communication: Helps different parts of app interact easily.</li>
+</ul>
+
+<h2>Real-World Use Cases</h2>
+<ul>
+    <li>Modular Applications</li>
+    <li>Form Validation</li>
+    <li>Animations & Transitions</li>
+    <li>Component Communication (React, Vue)</li>
+</ul>
+
+<h2>Conclusion</h2>
+<p>
+Custom events in JavaScript provide a powerful way to handle user-defined actions beyond built-in events. They help create flexible, modular, and scalable applications.
+</p>
+    </div>
+    <div id="add-event-listener" class="tab">
+
+    <h1 style="text-align: center;">JavaScript addEventListener() Method</h1>
+
+    <p><b>Last Updated :</b> 21 Aug, 2025</p>
+
+    <p>
+        The <b>addEventListener()</b> method is used to attach an event handler to an element in the DOM.
+        It listens for events like click, keydown, or submit and executes a function when the event occurs.
+    </p>
+
+    <h2>Syntax</h2>
+    <p><b>element.addEventListener(event, function, useCapture);</b></p>
+
+    <ul>
+        <li><b>element:</b> DOM element (button, div, document, etc.)</li>
+        <li><b>event:</b> Event type (click, keydown, submit)</li>
+        <li><b>function:</b> Function to execute</li>
+        <li><b>useCapture:</b> Optional (true/false)</li>
+    </ul>
+
+    <h2>How It Works</h2>
+    <ul>
+        <li>Select an element</li>
+        <li>Choose an event</li>
+        <li>Define a function to run</li>
+    </ul>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">basic-event.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+&lt;button id="try"&gt;Click here&lt;/button&gt;
+&lt;h1 id="text"&gt;&lt;/h1&gt;
+
+&lt;script&gt;
+document.getElementById("try").addEventListener("click", function () {
+    document.getElementById("text").innerText = "GeeksforGeeks";
+});
+&lt;/script&gt;
+</pre>
+    </div>
+
+    <h2>Multiple Event Listeners</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">multiple-events.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+const button = document.getElementById("myButton");
+const message = document.getElementById("message");
+
+button.addEventListener("click", function () {
+    button.style.backgroundColor = "lightblue";
+    message.innerText = "Button was clicked!";
+});
+
+button.addEventListener("mouseenter", function () {
+    message.innerText = "Mouse is over the button!";
+});
+
+button.addEventListener("mouseleave", function () {
+    message.innerText = "Mouse left the button!";
+});
+</pre>
+    </div>
+
+    <h2>Window Event Example</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">window-events.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+window.addEventListener('resize', function () {
+    console.log("Window resized");
+});
+
+window.addEventListener('scroll', function () {
+    console.log("Scrolling...");
+});
+
+window.addEventListener('keydown', function (event) {
+    console.log("Key pressed:", event.key);
+});
+</pre>
+    </div>
+
+    <h2>Event Propagation</h2>
+    <ul>
+        <li><b>Bubbling:</b> Event goes from child → parent</li>
+        <li><b>Capturing:</b> Event goes from parent → child</li>
+    </ul>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">propagation.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+parent.addEventListener('click', function () {
+    alert('Parent Clicked');
+}, true);
+
+child.addEventListener('click', function () {
+    alert('Child Clicked');
+});
+</pre>
+    </div>
+
+    <h2>Remove Event Listener</h2>
+
+    <!-- CONSOLE -->
+    <div class="console">
+        <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file">remove-event.html</span>
+            <button class="copyBtn">Copy</button>
+        </div>
+
+<pre>
+let count = 0;
+
+function handleClick() {
+    count++;
+    console.log(count);
+
+    if (count === 3) {
+        button.removeEventListener('click', handleClick);
+    }
+}
+
+button.addEventListener('click', handleClick);
+</pre>
+    </div>
+
+    <h2>Why Use addEventListener()</h2>
+    <ul>
+        <li>Cleaner code</li>
+        <li>Supports multiple events</li>
+        <li>Better performance</li>
+        <li>Works across browsers</li>
+        <li>Allows removing listeners</li>
+    </ul>
+
+    <h2>Best Practices</h2>
+    <ul>
+        <li>Use named functions</li>
+        <li>Avoid unnecessary event listeners</li>
+        <li>Use removeEventListener() when not needed</li>
+        <li>Handle events properly with preventDefault()</li>
+    </ul>
+
+    </div>
+
+    
+</div>
+<script>
+
+// =========================
+// SIDEBAR TOGGLE
+// =========================
+function toggleMenu(id) {
+    document.querySelectorAll(".subMenu").forEach(menu => {
+        if (menu.id !== id) menu.style.display = "none";
+    });
+
+    const menu = document.getElementById(id);
+    menu.style.display = (menu.style.display === "block") ? "none" : "block";
+}
+
+// =========================
+// KEEP ACTIVE TAB (IMPORTANT FIX)
+// =========================
+
+// Load saved tab on refresh
+window.addEventListener("DOMContentLoaded", () => {
+    const savedTab = localStorage.getItem("activeTab");
+
+    if (savedTab) {
+        showContent(savedTab);
+    } else {
+        document.querySelector(".tab.active").style.display = "flex";
+    }
+});
+
+// =========================
+// SHOW CONTENT FUNCTION
+// =========================
+function showContent(id) {
+
+    // hide all tabs
+    document.querySelectorAll(".tab").forEach(tab => {
+        tab.style.display = "none";
+        tab.classList.remove("active");
+    });
+
+    // remove active sidebar highlight
+    document.querySelectorAll(".sidebar p").forEach(p => {
+        p.classList.remove("active");
+    });
+
+    // show selected tab
+    const activeTab = document.getElementById(id);
+
+    if (activeTab) {
+        activeTab.style.display = "flex";
+        activeTab.classList.add("active");
+
+        // save state (VERY IMPORTANT)
+        localStorage.setItem("activeTab", id);
+
+        // animation
+        activeTab.style.opacity = "0";
+        activeTab.style.transform = "translateY(20px)";
+
+        setTimeout(() => {
+            activeTab.style.opacity = "1";
+            activeTab.style.transform = "translateY(0)";
+        }, 50);
+    }
+
+    // highlight clicked sidebar item
+    event.target.classList.add("active");
+}
+
+// =========================
+// COPY BUTTON
+// =========================
+document.querySelectorAll(".copyBtn").forEach(btn => {
+    btn.addEventListener("click", () => {
+        const code = btn.parentElement.nextElementSibling.innerText;
+        navigator.clipboard.writeText(code);
+
+        btn.innerText = "Copied!";
+        btn.style.background = "#22c55e";
+
+        setTimeout(() => {
+            btn.innerText = "Copy";
+            btn.style.background = "linear-gradient(90deg,#00A8FF,#18FF5B)";
+        }, 1500);
+    });
+});
+
+// =========================
+// FORCE SIDE-BY-SIDE LAYOUT (JS FIX)
+// =========================
+window.addEventListener("load", () => {
+    const sidebar = document.querySelector(".sidebar");
+    const content = document.querySelector(".content");
+
+    if (sidebar && content) {
+        // create wrapper dynamically
+        let wrapper = document.createElement("div");
+
+        wrapper.style.display = "flex";
+        wrapper.style.width = "100%";
+        wrapper.style.height = "100vh";
+
+        // insert wrapper before sidebar
+        sidebar.parentNode.insertBefore(wrapper, sidebar);
+
+        // move elements inside wrapper
+        wrapper.appendChild(sidebar);
+        wrapper.appendChild(content);
+
+        // fix sidebar width
+        sidebar.style.width = "250px";
+        sidebar.style.minWidth = "250px";
+        sidebar.style.height = "100vh";
+        sidebar.style.overflowY = "auto";
+
+        // fix content
+        content.style.flex = "1";
+        content.style.height = "100vh";
+        content.style.overflowY = "auto";
+    }
+});
+
+// =========================
+// 🔥 PRO CHATBOT
+// =========================
+
+// ===== FLOAT BUTTON =====
+const chatBtn = document.createElement("button");
+chatBtn.innerText = "💬";
+
+Object.assign(chatBtn.style, {
+    position: "fixed",
+    bottom: "20px",
+    right: "20px",
+    width: "60px",
+    height: "60px",
+    borderRadius: "50%",
+    border: "none",
+    background: "linear-gradient(135deg,#00A8FF,#18FF5B)",
+    color: "#fff",
+    fontSize: "22px",
+    cursor: "pointer",
+    zIndex: "10000",
+    boxShadow: "0 10px 25px rgba(0,0,0,0.4)"
+});
+
+document.body.appendChild(chatBtn);
+
+
+// ===== OVERLAY =====
+const overlay = document.createElement("div");
+
+Object.assign(overlay.style, {
+    position: "fixed",
+    top: "0",
+    left: "0",
+    width: "100%",
+    height: "100%",
+    background: "rgba(0,0,0,0.6)",
+    backdropFilter: "blur(8px)",
+    display: "none",
+    justifyContent: "center",
+    alignItems: "center",
+    zIndex: "9999"
+});
+
+document.body.appendChild(overlay);
+
+
+// ===== CHATBOX =====
+const chatBox = document.createElement("div");
+
+Object.assign(chatBox.style, {
+    width: "360px",
+    height: "500px",
+    background: "rgba(255,255,255,0.08)",
+    backdropFilter: "blur(20px)",
+    borderRadius: "20px",
+    display: "flex",
+    flexDirection: "column",
+    overflow: "hidden",
+    boxShadow: "0 20px 50px rgba(0,0,0,0.6)",
+    transform: "scale(0.8)",
+    opacity: "0",
+    transition: "all 0.3s ease"
+});
+
+
+// ===== HEADER =====
+const header = document.createElement("div");
+
+header.innerHTML = `
+    <span>TechEdify AI 🤖</span>
+    <span id="closeChat" style="cursor:pointer;font-size:18px;">✖</span>
+`;
+
+Object.assign(header.style, {
+    padding: "12px",
+    background: "linear-gradient(90deg,#00A8FF,#18FF5B)",
+    color: "#fff",
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    fontWeight: "bold"
+});
+
+
+// ===== MESSAGES =====
+const messages = document.createElement("div");
+
+Object.assign(messages.style, {
+    flex: "1",
+    padding: "10px",
+    overflowY: "auto",
+    display: "flex",
+    flexDirection: "column",
+    gap: "8px"
+});
+
+
+// ===== INPUT AREA =====
+const inputArea = document.createElement("div");
+inputArea.style.display = "flex";
+
+const input = document.createElement("input");
+input.placeholder = "Ask about HTML, CSS, JS...";
+Object.assign(input.style, {
+    flex: "1",
+    padding: "10px",
+    border: "none",
+    outline: "none",
+    background: "transparent",
+    color: "white"
+});
+
+const sendBtn = document.createElement("button");
+sendBtn.innerText = "➤";
+
+Object.assign(sendBtn.style, {
+    padding: "10px",
+    border: "none",
+    background: "#00A8FF",
+    color: "#fff",
+    cursor: "pointer"
+});
+
+inputArea.appendChild(input);
+inputArea.appendChild(sendBtn);
+
+
+// ===== APPEND =====
+chatBox.appendChild(header);
+chatBox.appendChild(messages);
+chatBox.appendChild(inputArea);
+overlay.appendChild(chatBox);
+
+
+// ===== OPEN CHAT =====
+chatBtn.onclick = () => {
+    overlay.style.display = "flex";
+
+    setTimeout(() => {
+        chatBox.style.transform = "scale(1)";
+        chatBox.style.opacity = "1";
+    }, 50);
+};
+
+
+// ===== CLOSE CHAT =====
+header.querySelector("#closeChat").onclick = () => {
+    chatBox.style.transform = "scale(0.8)";
+    chatBox.style.opacity = "0";
+
+    setTimeout(() => {
+        overlay.style.display = "none";
+    }, 300);
+};
+
+
+// ===== MESSAGE BUBBLE =====
+function createBubble(text, type) {
+    const msg = document.createElement("div");
+
+    msg.innerText = text;
+
+    Object.assign(msg.style, {
+        padding: "8px 12px",
+        borderRadius: "12px",
+        maxWidth: "75%",
+        fontSize: "13px",
+        color: "#fff",
+        alignSelf: type === "user" ? "flex-end" : "flex-start",
+        background: type === "user"
+            ? "linear-gradient(90deg,#00A8FF,#18FF5B)"
+            : "rgba(255,255,255,0.1)"
+    });
+
+    messages.appendChild(msg);
+    messages.scrollTop = messages.scrollHeight;
+}
+
+
+// ===== BOT THINKING =====
+function botTyping(callback) {
+    const typing = createBubble("Typing...", "bot");
+
+    setTimeout(() => {
+        messages.removeChild(messages.lastChild);
+        callback();
+    }, 1000);
+}
+
+
+// ===== SMART REPLIES =====
+function getReply(msg) {
+    msg = msg.toLowerCase();
+
+    if (msg.includes("html")) return "HTML structures web pages 🧱";
+    if (msg.includes("css")) return "CSS styles your website 🎨";
+    if (msg.includes("js")) return "JavaScript adds interactivity ⚡";
+    if (msg.includes("hello")) return "Hey 👋 how can I help?";
+    
+    return "Try asking about HTML, CSS or JS 😎";
+}
+
+
+// ===== SEND MESSAGE =====
+function sendMessage() {
+    if (input.value.trim() === "") return;
+
+    const userText = input.value;
+    createBubble(userText, "user");
+
+    input.value = "";
+
+    botTyping(() => {
+        const reply = getReply(userText);
+        createBubble(reply, "bot");
+    });
+}
+
+sendBtn.onclick = sendMessage;
+
+input.addEventListener("keypress", (e) => {
+    if (e.key === "Enter") sendMessage();
+});
+// =========================
+// 🔍 SEARCH FUNCTIONALITY
+// =========================
+
+const searchInput = document.querySelector(".search input");
+const searchBtn = document.querySelector(".search button");
+
+// create suggestion box
+const suggestionBox = document.createElement("div");
+
+suggestionBox.style.position = "absolute";
+suggestionBox.style.top = "45px";
+suggestionBox.style.left = "0";
+suggestionBox.style.width = "100%";
+suggestionBox.style.background = "#020617";
+suggestionBox.style.border = "1px solid rgba(255,255,255,0.2)";
+suggestionBox.style.borderRadius = "5px";
+suggestionBox.style.display = "none";
+suggestionBox.style.flexDirection = "column";
+suggestionBox.style.zIndex = "999";
+
+document.querySelector(".search").style.position = "relative";
+document.querySelector(".search").appendChild(suggestionBox);
+
+// pages map
+const pages = {
+    html: "html.html",
+    css: "css.html",
+    javascript: "js.html",
+    js: "js.html"
+};
+
+// =========================
+// SHOW SUGGESTIONS
+// =========================
+searchInput.addEventListener("input", () => {
+
+    const value = searchInput.value.toLowerCase().trim();
+    suggestionBox.innerHTML = "";
+
+    if (value === "") {
+        suggestionBox.style.display = "none";
+        return;
+    }
+
+    let found = false;
+
+    Object.keys(pages).forEach(key => {
+        if (key.includes(value)) {
+            found = true;
+
+            const item = document.createElement("div");
+            item.innerText = key.toUpperCase();
+
+            item.style.padding = "10px";
+            item.style.cursor = "pointer";
+            item.style.color = "white";
+
+            item.addEventListener("mouseenter", () => {
+                item.style.background = "#00A8FF";
+            });
+
+            item.addEventListener("mouseleave", () => {
+                item.style.background = "transparent";
+            });
+
+            // click suggestion
+            item.addEventListener("click", () => {
+                window.location.href = pages[key];
+            });
+
+            suggestionBox.appendChild(item);
+        }
+    });
+
+    suggestionBox.style.display = found ? "flex" : "none";
+});
+
+
+// =========================
+// SEARCH BUTTON CLICK
+// =========================
+searchBtn.addEventListener("click", () => {
+
+    const value = searchInput.value.toLowerCase().trim();
+
+    if (pages[value]) {
+        window.location.href = pages[value];
+    } else {
+        alert("Invalid Input ❌");
+    }
+});
+
+
+// =========================
+// ENTER KEY SUPPORT
+// =========================
+searchInput.addEventListener("keypress", (e) => {
+    if (e.key === "Enter") {
+        searchBtn.click();
+    }
+});
+
+
+// =========================
+// CLOSE SUGGESTIONS ON OUTSIDE CLICK
+// =========================
+document.addEventListener("click", (e) => {
+    if (!document.querySelector(".search").contains(e.target)) {
+        suggestionBox.style.display = "none";
+    }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #01122b;
+    font-family: sans-serif;
+}
+
+/* NAVBAR */
+nav {
+    height: 60px;
+    width: 100%;
+    background-color: #010f1a;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+nav .logo {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+nav .logo .text {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 10px;
+    background: linear-gradient(90deg, #00A8FF, #18FF5B);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* SEARCH */
+nav .search {
+    display: flex;
+    align-items: center;
+    gap: 0;
+
+}
+
+nav .search .icon {
+    color: white;
+    background: linear-gradient(90deg, #00A8FF, #18FF5B);
+    height: 30px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+
+nav .search input {
+    padding: 5px 150px 5px 20px;
+    border: none;
+    background-color: #010F1A;
+    color: white;
+    outline: none;
+}
+
+nav .search button {
+    padding: 5px 10px;
+    border: none;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+    background: linear-gradient(90deg, #00A8FF, #18FF5B);
+    color: white;
+}
+
+/* SIGNUP */
+nav .signup button {
+    margin-right: 10px;
+    padding: 5px 15px;
+    border-radius: 6px;
+    background: linear-gradient(90deg, #00A8FF, #18FF5B);
+    color: white;
+    border: none;
+}
+
+/* SUBNAV */
+.nav {
+    height: 40px;
+    width: 100%;
+    background-color: #010f1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+
+    border-top: 1px solid;
+    border-image: linear-gradient(90deg, #00A8FF, #18FF5B) 1;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    background: linear-gradient(90deg, #00A8FF, #18FF5B);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.content {
+    height: 500px;
+    width: 80%;
+    background: linear-gradient(135deg, #022d4e, #010f1a);
+    border-radius: 10px;
+    margin: 30px auto;
+    border: transparent 1px solid;
+    border-radius: 5px;
+}
+
+.content {
+    height: auto;
+    width: 80%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #022d4e, #010f1a);
+}
+
+/* HEADING */
+.content h1 {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    font-size: 32px;
+}
+
+/* FLEX CONTAINER */
+.content > div {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* COURSE CARDS (BIGGER NOW) */
+.content > div > div {
+    background: #010f1a;
+    color: white;
+    padding: 25px;
+    width: 300px; /* 🔥 increased size */
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center; /* helps center content */
+}
+
+/* TITLE */
+.content h2 {
+    margin-bottom: 10px;
+}
+
+/* HOVER EFFECT */
+.content > div > div:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 20px 40px rgba(0, 168, 255, 0.35);
+}
+
+/* BUTTON CENTER */
+.content button {
+    display: block;
+    margin: 15px auto 0 auto; /* 🔥 center button */
+    padding: 7px 15px;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(90deg,#00A8FF,#18FF5B);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.content button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px rgba(0,168,255,0.5);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .content > div {
+        flex-direction: column;
+        align-items: center;
+    }
+}
